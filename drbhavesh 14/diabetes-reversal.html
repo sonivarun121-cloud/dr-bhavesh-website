@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Diabetes Reversal — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="The science, approach, nutrition, movement and education behind lasting diabetes reversal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== DIABETES REVERSAL ===== */
+.dr-hero{position:relative;min-height:92svh;display:flex;align-items:center;padding:120px var(--pad) 80px;color:var(--bone);overflow:hidden}
+.dr-hero .frame{position:absolute;inset:0;border-radius:0}
+.dr-hero .frame .veil{background:linear-gradient(110deg,rgba(12,23,18,.94),rgba(12,23,18,.55) 60%,rgba(12,23,18,.2))}
+.dr-hero .in{position:relative;z-index:4;max-width:1000px}
+.dr-hero .idx{font-family:var(--accent);font-style:italic;color:var(--honey);font-size:clamp(18px,2vw,26px)}
+.dr-hero h1{font-family:var(--display);font-weight:500;font-size:clamp(44px,8vw,140px);letter-spacing:-0.045em;line-height:0.88;margin:18px 0 26px}
+.dr-hero h1 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.dr-hero .lead{max-width:540px;color:rgba(243,241,234,.82)}
+/* science gauges */
+.sci{padding:clamp(70px,11vh,150px) var(--pad)}
+.sci-head{display:grid;grid-template-columns:0.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:end;margin-bottom:70px}
+.sci-head h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,76px);letter-spacing:-0.035em;line-height:0.96}
+.sci-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.sci-head p{font-size:16px;line-height:1.8;color:var(--muted);max-width:480px}
+.gauges{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.gauge{border:1px solid var(--line);border-radius:var(--r-lg);padding:34px;background:var(--bone)}
+.gauge .big{font-family:var(--display);font-weight:600;font-size:clamp(44px,5vw,72px);color:var(--forest);letter-spacing:-0.03em;line-height:1}
+.gauge .big em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.gauge h4{font-family:var(--display);font-weight:500;font-size:17px;margin:16px 0 8px}
+.gauge p{font-size:14px;color:var(--muted);line-height:1.65;margin-bottom:20px}
+.gauge .track{height:5px;background:var(--bone-2);border-radius:5px;overflow:hidden}
+.gauge .track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pine),var(--honey));transition:width 1.6s var(--ease)}
+.gauge.in .track i{width:var(--w)}
+/* pillars (pinned-style stack) */
+.pillars{background:var(--forest);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.pillars-head{margin-bottom:60px;max-width:760px}
+.pillars-head h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,76px);letter-spacing:-0.04em;line-height:0.94}
+.pillars-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.pillar{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:clamp(20px,4vw,60px);padding:44px 0;border-top:1px solid var(--line-dk-soft);align-items:center}
+.pillar .pn{font-family:var(--accent);font-style:italic;font-size:clamp(34px,4vw,64px);color:var(--honey)}
+.pillar h3{font-family:var(--display);font-weight:500;font-size:clamp(24px,2.6vw,40px);letter-spacing:-0.02em;margin-bottom:10px}
+.pillar .pdesc{color:rgba(243,241,234,.68);line-height:1.8}
+.pillar .pimg{height:clamp(320px,32vw,420px);border-radius:var(--r)}
+/* lifestyle cards */
+.life{padding:clamp(70px,11vh,150px) var(--pad)}
+.life-head{text-align:center;max-width:760px;margin:0 auto 60px}
+.life-head h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,72px);letter-spacing:-0.035em;line-height:0.96}
+.life-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.life-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.lcard{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;padding:36px;color:var(--bone)}
+.lcard .frame{position:absolute;inset:0;border-radius:var(--r-lg)}
+.lcard .frame .veil{background:linear-gradient(to top,rgba(12,23,18,.9),rgba(12,23,18,.05) 75%)}
+.lcard .c{position:relative;z-index:4}
+.lcard h3{font-family:var(--display);font-weight:500;font-size:clamp(24px,2.6vw,34px);letter-spacing:-0.02em;margin-bottom:10px}
+.lcard p{color:rgba(243,241,234,.78);line-height:1.7;max-width:440px}
+/* faq */
+.faq{background:var(--ink);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.faq-grid{display:grid;grid-template-columns:0.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:start}
+.faq h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,72px);letter-spacing:-0.04em;line-height:0.94;position:sticky;top:120px}
+.faq h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.faq details{border-top:1px solid var(--line-dk-soft)}
+.faq details:last-child{border-bottom:1px solid var(--line-dk-soft)}
+.faq summary{list-style:none;cursor:pointer;padding:28px 0;display:flex;justify-content:space-between;gap:24px;font-family:var(--display);font-weight:500;font-size:clamp(18px,2vw,26px)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pl{color:var(--honey);transition:transform .4s var(--ease)}
+.faq details[open] summary .pl{transform:rotate(45deg)}
+.faq p{padding:0 0 30px;color:rgba(243,241,234,.66);line-height:1.85;max-width:640px}
+/* cta */
+.dr-cta{padding:clamp(70px,12vh,160px) var(--pad);text-align:center}
+.dr-cta h2{font-family:var(--display);font-weight:500;font-size:clamp(36px,6.5vw,110px);letter-spacing:-0.04em;line-height:0.9;max-width:16ch;margin:0 auto 36px}
+.dr-cta h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+@media(max-width:900px){.sci-head{grid-template-columns:1fr}.gauges{grid-template-columns:1fr}.pillar{grid-template-columns:1fr;gap:14px}.pillar .pimg{height:auto;aspect-ratio:4/5;order:3}.life-grid{grid-template-columns:1fr}.faq-grid{grid-template-columns:1fr}.faq h2{position:static}}
+</style>
+</head>
+<body data-page="diabetes-reversal" data-darknav>
+
+<section class="dr-hero">
+  <div class="frame" data-parallax="0.04"><img src="assets/img/real/salad-bowl.webp" alt="Fresh whole foods" onerror="this.remove()"><div class="veil"></div></div>
+  <div class="in">
+    <span class="idx" data-hero>03 — Diabetes Reversal</span>
+    <h1 class="clip" data-hero>It can be<br><em>reversed</em>.</h1>
+    <p class="lead clip" data-hero>Type 2 diabetes is a metabolic state, not a permanent fate. With the right protocol, the body can heal itself — and the data proves it.</p>
+  </div>
+</section>
+
+<section class="sci">
+  <div class="sci-head">
+    <h2 class="reveal">The <em>science</em>,<br>made simple.</h2>
+    <p class="reveal d1">Reversal works by removing the metabolic burden that overwhelms the body — restoring insulin sensitivity, healing the pancreas, and rebalancing energy from the inside out.</p>
+  </div>
+  <div class="gauges">
+    <div class="gauge reveal" style="--w:80%"><div class="big">80<em>%</em></div><h4>Insulin sensitivity restored</h4><p>Among engaged patients within the first structured phase.</p><div class="track"><i></i></div></div>
+    <div class="gauge reveal d1" style="--w:60%"><div class="big">60<em>%</em></div><h4>Medication reduced</h4><p>Many taper or stop medication under medical supervision.</p><div class="track"><i></i></div></div>
+    <div class="gauge reveal d2" style="--w:75%"><div class="big">90<em>d</em></div><h4>Visible change</h4><p>Most patients see meaningful metabolic shifts within 90 days.</p><div class="track"><i></i></div></div>
+  </div>
+</section>
+
+<section class="pillars">
+  <div class="pillars-head">
+    <p class="eyebrow reveal">The Reversal Method™</p>
+    <h2 class="reveal d1" style="margin-top:18px">Four <em>pillars</em>.<br>One transformation.</h2>
+  </div>
+  <div class="pillar reveal"><div class="pn">01</div><div><h3>Nutrition</h3><p class="pdesc">A personalised, whole-food approach that stabilises blood sugar and reverses insulin resistance — without deprivation or fads.</p></div><div class="pimg frame hoverable"><img src="assets/img/real/salad-bowl.webp" alt="Nutrition" loading="lazy" onerror="this.remove()"></div></div>
+  <div class="pillar reveal"><div class="pn">02</div><div><h3>Movement</h3><p class="pdesc">Intelligent, sustainable activity that improves glucose uptake and rebuilds metabolic resilience — designed for real life.</p></div><div class="pimg frame hoverable"><img src="assets/img/real/fitness-flatlay.webp" alt="Movement" loading="lazy" onerror="this.remove()"></div></div>
+  <div class="pillar reveal"><div class="pn">03</div><div><h3>Sleep &amp; stress</h3><p class="pdesc">The hidden drivers of blood sugar. We restore the rhythms and calm that allow the body to repair and rebalance.</p></div><div class="pimg frame hoverable" data-tone="jade"><img src="assets/img/real/glucometer.jpg" alt="Rest" loading="lazy" onerror="this.remove()"></div></div>
+  <div class="pillar reveal"><div class="pn">04</div><div><h3>Education</h3><p class="pdesc">Understanding is the catalyst for lasting change. Every patient learns the ‘why’ behind every ‘what’.</p></div><div class="pimg frame hoverable" data-tone="ink"><img src="assets/img/real/consultation.webp" alt="Education" loading="lazy" onerror="this.remove()"></div></div>
+</section>
+
+<section class="life">
+  <div class="life-head">
+    <p class="eyebrow reveal">A day, redesigned</p>
+    <h2 class="reveal d1" style="margin-top:16px">Small <em>rituals</em>,<br>profound results.</h2>
+  </div>
+  <div class="life-grid">
+    <div class="lcard reveal"><div class="frame"><img src="assets/img/real/salad-bowl.webp" alt="" loading="lazy" onerror="this.remove()"><div class="veil"></div></div><div class="c"><h3>Eat for your metabolism</h3><p>Plates built around fibre, protein and healthy fats — designed to keep blood sugar calm and energy steady.</p></div></div>
+    <div class="lcard reveal d1"><div class="frame"><img src="assets/img/real/teaching.webp" alt="" loading="lazy" onerror="this.remove()"><div class="veil"></div></div><div class="c"><h3>Move with intention</h3><p>A daily rhythm of walking, strength and breath — enough to transform, gentle enough to sustain.</p></div></div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="faq-grid">
+    <h2 class="reveal">Honest<br><em>answers</em>.</h2>
+    <div>
+      <details class="reveal" open><summary>Is diabetes reversal permanent? <span class="pl">+</span></summary><p>Reversal means achieving healthy blood sugar without medication. Staying there depends on sustained lifestyle — which is exactly what the method is built to make achievable and enjoyable for life.</p></details>
+      <details class="reveal d1"><summary>Will I have to stop all medication? <span class="pl">+</span></summary><p>Never on your own. Any change to medication happens gradually and under careful medical supervision, guided by your real-time results.</p></details>
+      <details class="reveal d2"><summary>How quickly will I see results? <span class="pl">+</span></summary><p>Most patients notice meaningful shifts in energy and blood sugar within the first few weeks, with deeper metabolic change over 90 days.</p></details>
+      <details class="reveal d3"><summary>Does this work for type 1 diabetes? <span class="pl">+</span></summary><p>The reversal protocol is designed for type 2 and prediabetes. People with type 1 can still benefit from improved metabolic health, but type 1 cannot be reversed.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="dr-cta">
+  <h2 class="reveal">Your turning point<br>starts <em>today</em>.</h2>
+  <div class="reveal d1"><a href="consultation.html" class="btn btn-honey">Book your consultation <span class="arw">→</span></a></div>
+</section>
+
+<script src="assets/js/main.js"></script>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.4});document.querySelectorAll('.gauge').forEach(function(g){io.observe(g);});})();
+</script>
+</body>
+</html>

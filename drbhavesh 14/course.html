@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>The Reversal Method™ — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="The flagship 16-week programme to reverse type 2 diabetes — curriculum, benefits, enrollment and FAQ.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== COURSE ===== */
+.enrollbar{position:fixed;top:0;left:0;width:100%;z-index:790;background:var(--ink);color:var(--bone);display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);transform:translateY(-100%);transition:transform .5s var(--ease)}
+.enrollbar.show{transform:none}
+.enrollbar .t{font-family:var(--display);font-weight:500;font-size:15px}
+.enrollbar .t small{color:var(--honey);margin-left:12px}
+.cs-hero{position:relative;min-height:96svh;display:flex;align-items:flex-end;padding:120px var(--pad) clamp(50px,7vh,90px);color:var(--bone);overflow:hidden}
+.cs-hero .frame{position:absolute;inset:0;border-radius:0}
+.cs-hero .frame .veil{background:linear-gradient(to top,rgba(12,23,18,.94),rgba(12,23,18,.3) 70%)}
+.cs-hero .in{position:relative;z-index:4;max-width:1000px}
+.cs-hero .tag{display:inline-block;font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--honey);color:var(--ink);padding:7px 14px;border-radius:30px;margin-bottom:22px}
+.cs-hero h1{font-family:var(--display);font-weight:500;font-size:clamp(44px,8vw,140px);letter-spacing:-0.045em;line-height:0.86}
+.cs-hero h1 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.cs-hero .meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:30px}
+.cs-hero .meta div b{font-family:var(--display);font-weight:600;font-size:22px;display:block}
+.cs-hero .meta div span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(243,241,234,.6)}
+/* intro */
+.cs-intro{padding:clamp(70px,11vh,150px) var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,90px);align-items:center}
+.cs-intro h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.4vw,60px);letter-spacing:-0.035em;line-height:1}
+.cs-intro h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.cs-intro p{font-size:16px;line-height:1.85;color:var(--muted)}
+.cs-intro p+p{margin-top:18px}
+/* benefits */
+.ben{background:var(--forest);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.ben-head{max-width:720px;margin-bottom:54px}
+.ben-head h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.6vw,66px);letter-spacing:-0.035em;line-height:0.98}
+.ben-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.ben-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-dk-soft);border:1px solid var(--line-dk-soft);border-radius:var(--r-lg);overflow:hidden}
+.ben-grid .b{background:var(--forest);padding:38px 32px;min-height:230px;display:flex;flex-direction:column}
+.ben-grid .b .n{font-family:var(--accent);font-style:italic;font-size:26px;color:var(--honey)}
+.ben-grid .b h3{font-family:var(--display);font-weight:500;font-size:21px;margin:auto 0 12px;letter-spacing:-0.01em}
+.ben-grid .b p{font-size:14px;color:rgba(243,241,234,.66);line-height:1.7}
+/* curriculum */
+.cur{padding:clamp(70px,11vh,150px) var(--pad)}
+.cur-head{display:grid;grid-template-columns:0.9fr 1.1fr;gap:40px;align-items:end;margin-bottom:50px}
+.cur-head h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,72px);letter-spacing:-0.035em;line-height:0.96}
+.cur-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.cur-head p{font-size:16px;color:var(--muted);line-height:1.8;max-width:460px}
+.mod{border-top:1px solid var(--line)}
+.mod:last-child{border-bottom:1px solid var(--line)}
+.mod summary{list-style:none;cursor:pointer;padding:30px 0;display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:center}
+.mod summary::-webkit-details-marker{display:none}
+.mod .mn{font-family:var(--accent);font-style:italic;font-size:26px;color:var(--jade)}
+.mod .mt{font-family:var(--display);font-weight:500;font-size:clamp(19px,2.2vw,28px);letter-spacing:-0.02em}
+.mod .pl{color:var(--honey);font-size:20px;transition:transform .4s var(--ease)}
+.mod[open] .pl{transform:rotate(45deg)}
+.mod .det{padding:0 0 30px 104px;color:var(--muted);line-height:1.85;max-width:680px}
+.mod .det ul{list-style:none;margin-top:12px}
+.mod .det li{padding:7px 0;padding-left:22px;position:relative}
+.mod .det li::before{content:'\2014';position:absolute;left:0;color:var(--jade)}
+@media(max-width:980px){.mod .det{padding-left:0}}
+/* who */
+.who-sec{background:var(--bone-2);padding:clamp(70px,11vh,150px) var(--pad)}
+.who-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.who-grid .wimg{height:clamp(360px,55vh,560px)}
+.who-sec h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.4vw,60px);letter-spacing:-0.035em;line-height:1;margin-bottom:30px}
+.who-sec h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.who-sec li{list-style:none;display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.who-sec li::before{content:'\2713';color:var(--jade);font-weight:700;font-size:18px}
+/* testimonial */
+.cs-test{padding:clamp(70px,12vh,160px) var(--pad);text-align:center}
+.cs-test blockquote{font-family:var(--accent);font-weight:300;font-style:italic;font-size:clamp(26px,4vw,58px);line-height:1.22;letter-spacing:-0.02em;max-width:18ch;margin:0 auto}
+.cs-test blockquote b{font-style:normal;font-family:var(--display);font-weight:500;color:var(--pine)}
+.cs-test cite{display:block;margin-top:36px;font-family:var(--display);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-style:normal}
+/* enroll */
+.enroll{background:var(--ink);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.enroll-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.enroll .price-card{background:#13231b;border:1px solid var(--line-dk-soft);border-radius:var(--r-lg);padding:clamp(36px,4vw,56px)}
+.enroll .price-card .was{font-size:18px;color:rgba(243,241,234,.45);text-decoration:line-through}
+.enroll .price-card .now{font-family:var(--display);font-weight:600;font-size:clamp(50px,7vw,90px);letter-spacing:-0.04em;line-height:1;margin:6px 0}
+.enroll .price-card .now em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.enroll .price-card .note{color:rgba(243,241,234,.6);margin:14px 0 28px}
+.enroll h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,72px);letter-spacing:-0.035em;line-height:0.96}
+.enroll h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.enroll .incl{margin-top:26px}
+.enroll .incl li{list-style:none;padding:11px 0;border-top:1px solid var(--line-dk-soft);display:flex;gap:12px;color:rgba(243,241,234,.82)}
+.enroll .incl li::before{content:'\2713';color:var(--honey);font-weight:700}
+/* faq */
+.cs-faq{padding:clamp(70px,11vh,150px) var(--pad)}
+.cs-faq h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.6vw,60px);letter-spacing:-0.035em;margin-bottom:44px;text-align:center}
+.cs-faq h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.cs-faq .wrapf2{max-width:880px;margin:0 auto}
+.cs-faq details{border-top:1px solid var(--line)}
+.cs-faq details:last-child{border-bottom:1px solid var(--line)}
+.cs-faq summary{list-style:none;cursor:pointer;padding:26px 0;display:flex;justify-content:space-between;gap:20px;font-family:var(--display);font-weight:500;font-size:clamp(17px,1.9vw,23px)}
+.cs-faq summary::-webkit-details-marker{display:none}
+.cs-faq summary .pl{color:var(--honey);transition:transform .4s var(--ease)}
+.cs-faq details[open] summary .pl{transform:rotate(45deg)}
+.cs-faq p{padding:0 0 28px;color:var(--muted);line-height:1.85;max-width:680px}
+@media(max-width:900px){.cs-intro,.who-grid,.enroll-in{grid-template-columns:1fr;gap:30px}.cur-head{grid-template-columns:1fr}.ben-grid{grid-template-columns:1fr}.who-grid .wimg{height:64vw}.mod summary{grid-template-columns:50px 1fr auto;gap:14px}}
+</style>
+</head>
+<body data-page="course" data-darknav>
+
+<div class="enrollbar" id="ebar"><div class="t">The Reversal Method™ <small>₹14,999 · 16 weeks</small></div><button type="button" class="btn btn-honey" style="padding:11px 22px" data-buy="reversal-method">Enroll now</button></div>
+
+<section class="cs-hero">
+  <div class="frame" data-parallax="0.04"><img src="assets/img/real/teaching.webp" alt="The Reversal Method" onerror="this.remove()"><div class="veil"></div></div>
+  <div class="in">
+    <span class="tag" data-hero>Flagship Programme · 06</span>
+    <h1 class="clip" data-hero>The Reversal<br><em>Method™</em></h1>
+    <div class="meta clip" data-hero>
+      <div><b>16 weeks</b><span>Guided journey</span></div>
+      <div><b>48 lessons</b><span>Video &amp; workbooks</span></div>
+      <div><b>4.9 ★</b><span>12,000+ students</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-intro">
+  <h2 class="reveal">Everything you need to <em>reverse</em> type 2 diabetes — in one guided journey.</h2>
+  <div class="reveal d1">
+    <p>This is the complete system Dr. Bhavesh has refined across thousands of patients — distilled into a structured, supported, and deeply human programme.</p>
+    <p>Over sixteen weeks, you’ll learn the science, build the habits, track your numbers, and step into a future that once felt impossible — all at your own pace, with expert guidance every step of the way.</p>
+  </div>
+</section>
+
+<section class="ben">
+  <div class="ben-head">
+    <p class="eyebrow reveal">Why it works</p>
+    <h2 class="reveal d1" style="margin-top:16px">More than a course.<br>A <em>transformation</em>.</h2>
+  </div>
+  <div class="ben-grid">
+    <div class="b reveal"><span class="n">01</span><h3>Root-cause science</h3><p>Understand exactly why diabetes develops — and precisely how to undo it.</p></div>
+    <div class="b reveal d1"><span class="n">02</span><h3>Personalised plans</h3><p>Nutrition and movement adapted to your body, culture and routine.</p></div>
+    <div class="b reveal d2"><span class="n">03</span><h3>Real accountability</h3><p>Weekly check-ins, lab tracking and a community that keeps you going.</p></div>
+    <div class="b reveal d3"><span class="n">04</span><h3>Lifelong habits</h3><p>Change designed to last — enjoyable enough to never feel like a diet.</p></div>
+    <div class="b reveal d4"><span class="n">05</span><h3>Medical oversight</h3><p>Any medication changes happen safely, under expert supervision.</p></div>
+    <div class="b reveal d5"><span class="n">06</span><h3>Certified completion</h3><p>Earn a certificate — and a new chapter in your health story.</p></div>
+  </div>
+</section>
+
+<section class="cur">
+  <div class="cur-head">
+    <h2 class="reveal">The <em>curriculum</em></h2>
+    <p class="reveal d1">Four phases, sixteen weeks — a deliberate arc from understanding to lasting transformation.</p>
+  </div>
+  <details class="mod reveal" open><summary><span class="mn">01</span><span class="mt">Foundations · Weeks 1–4</span><span class="pl">+</span></summary><div class="det">Understand the science of insulin resistance and set your baseline.<ul><li>The metabolic story of type 2 diabetes</li><li>Reading your own labs with confidence</li><li>Setting up your reversal toolkit</li></ul></div></details>
+  <details class="mod reveal"><summary><span class="mn">02</span><span class="mt">Nutrition Reset · Weeks 5–8</span><span class="pl">+</span></summary><div class="det">Build the metabolic plate and rewire your relationship with food.<ul><li>The reversal plate, meal by meal</li><li>Smart swaps for Indian kitchens</li><li>Eating out, festivals and real life</li></ul></div></details>
+  <details class="mod reveal"><summary><span class="mn">03</span><span class="mt">Movement &amp; Rhythm · Weeks 9–12</span><span class="pl">+</span></summary><div class="det">Layer in movement, sleep and stress mastery.<ul><li>Strength and walking protocols</li><li>Sleep as medicine</li><li>Stress, cortisol and blood sugar</li></ul></div></details>
+  <details class="mod reveal"><summary><span class="mn">04</span><span class="mt">Reversal &amp; Beyond · Weeks 13–16</span><span class="pl">+</span></summary><div class="det">Lock in results and build a life that sustains them.<ul><li>Tapering medication safely</li><li>Your lifelong maintenance blueprint</li><li>Becoming your own health leader</li></ul></div></details>
+</section>
+
+<section class="who-sec">
+  <div class="who-grid">
+    <div class="wimg frame hoverable reveal" data-parallax="0.05"><img src="assets/img/real/salad-bowl.webp" alt="Who should join" loading="lazy" onerror="this.remove()"></div>
+    <div class="reveal d1">
+      <h2>Who this is <em>for</em>.</h2>
+      <ul style="padding:0;margin:0">
+        <li>Anyone with type 2 diabetes or prediabetes ready for real change</li>
+        <li>People tired of simply ‘managing’ rising medication</li>
+        <li>Those with a family history who want to prevent it</li>
+        <li>Partners and carers supporting a loved one</li>
+        <li>Clinicians who want to understand reversal first-hand</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cs-test">
+  <blockquote class="reveal">“Sixteen weeks changed what I thought my whole <b>future</b> would look like.”</blockquote>
+  <cite class="reveal d1">Priya N. · Programme graduate</cite>
+</section>
+
+<section class="enroll on-dark" id="enroll">
+  <div class="enroll-in">
+    <div class="reveal">
+      <p class="eyebrow" style="color:var(--honey)">Enrollment open</p>
+      <h2 style="margin-top:16px">Begin your<br><em>reversal</em>.</h2>
+      <ul class="incl">
+        <li>16-week guided programme &amp; 48 lessons</li>
+        <li>Workbooks, meal plans &amp; trackers</li>
+        <li>Weekly group coaching calls</li>
+        <li>Private community access</li>
+        <li>Certificate of completion</li>
+      </ul>
+    </div>
+    <div class="price-card reveal d1">
+      <span class="was">₹24,999</span>
+      <div class="now">₹14,999</div>
+      <p class="note">One-time enrollment · lifetime access · launch pricing</p>
+      <button type="button" class="btn btn-honey" style="width:100%;justify-content:center" data-buy="reversal-method">Enroll &amp; pay securely <span class="arw">→</span></button>
+      <p style="text-align:center;margin-top:14px;font-size:12px;letter-spacing:.04em;color:rgba(243,241,234,.72)">🔒 Secure checkout · UPI · Cards · Net banking</p>
+      <a href="consultation.html" class="btn btn-line" style="width:100%;justify-content:center;margin-top:12px">Talk to an advisor</a>
+    </div>
+  </div>
+</section>
+
+<section class="cs-faq">
+  <h2 class="reveal">Questions, <em>answered</em>.</h2>
+  <div class="wrapf2">
+    <details class="reveal" open><summary>How much time do I need each week? <span class="pl">+</span></summary><p>Around 2–3 hours of learning plus your daily lifestyle practice. Everything is self-paced, so you can fit it around real life.</p></details>
+    <details class="reveal d1"><summary>Is there medical supervision? <span class="pl">+</span></summary><p>Yes. The programme is built around safe, supervised change — especially for anything involving your medication.</p></details>
+    <details class="reveal d2"><summary>What if it doesn’t work for me? <span class="pl">+</span></summary><p>We offer a 14-day satisfaction guarantee. If the programme isn’t right for you, we’ll make it right.</p></details>
+    <details class="reveal d3"><summary>Do I get lifetime access? <span class="pl">+</span></summary><p>Absolutely. Enroll once and revisit every lesson, update and resource for life.</p></details>
+  </div>
+</section>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/payments.js"></script>
+<script src="assets/js/cms.js"></script>
+<script>
+(function(){var bar=document.getElementById('ebar');window.addEventListener('scroll',function(){bar.classList.toggle('show',window.scrollY>700);},{passive:true});})();
+</script>
+</body>
+</html>

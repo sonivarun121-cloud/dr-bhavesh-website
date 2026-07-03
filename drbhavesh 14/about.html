@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>About — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="The story, journey, values and mission of Dr. Bhavesh Chaudhary.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== ABOUT ===== */
+.ab-hero{padding:clamp(150px,22vh,280px) var(--pad) 0;display:grid;grid-template-columns:1.3fr 0.7fr;gap:clamp(30px,5vw,70px);align-items:end}
+.ab-hero .idx{font-family:var(--accent);font-style:italic;font-size:clamp(18px,2vw,26px);color:var(--jade);display:block;margin-bottom:18px}
+.ab-hero h1{font-family:var(--display);font-weight:500;font-size:clamp(44px,8.5vw,150px);letter-spacing:-0.045em;line-height:0.86}
+.ab-hero h1 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.ab-hero .lead{padding-bottom:14px}
+.ab-portrait{height:clamp(420px,80vh,820px);margin:clamp(50px,8vh,110px) var(--pad) 0}
+/* intro */
+.ab-intro{padding:clamp(70px,11vh,150px) var(--pad);max-width:1100px;margin:0 auto;text-align:center}
+.ab-intro p{font-family:var(--accent);font-weight:300;font-size:clamp(24px,3.4vw,46px);line-height:1.32;letter-spacing:-0.01em}
+.ab-intro p em{font-style:italic;color:var(--pine)}
+/* timeline */
+.tl{background:var(--forest);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.tl-head{margin-bottom:60px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
+.tl-head h2{font-family:var(--display);font-weight:500;font-size:clamp(34px,5.5vw,82px);letter-spacing:-0.04em;line-height:0.92}
+.tl-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.tl-row{display:grid;grid-template-columns:160px 1fr;gap:clamp(20px,4vw,60px);padding:36px 0;border-top:1px solid var(--line-dk-soft);align-items:start}
+.tl-row .yr{font-family:var(--display);font-weight:600;font-size:clamp(28px,3vw,46px);color:var(--honey);letter-spacing:-0.02em}
+.tl-row h3{font-family:var(--display);font-weight:500;font-size:clamp(20px,2.2vw,30px);margin-bottom:10px}
+.tl-row p{color:rgba(243,241,234,.66);max-width:620px;line-height:1.75}
+/* values */
+.vals{padding:clamp(70px,11vh,150px) var(--pad)}
+.vals-head{max-width:760px;margin-bottom:60px}
+.vals-head h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5vw,72px);letter-spacing:-0.035em;line-height:0.96}
+.vals-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.vcard{background:var(--bone);padding:clamp(30px,3vw,50px);min-height:300px;display:flex;flex-direction:column;transition:background .5s}
+.vcard:hover{background:var(--bone-2)}
+.vcard .vn{font-family:var(--accent);font-style:italic;font-size:30px;color:var(--jade)}
+.vcard h3{font-family:var(--display);font-weight:500;font-size:clamp(22px,2.2vw,30px);margin:auto 0 14px;letter-spacing:-0.02em}
+.vcard p{color:var(--muted);line-height:1.75;font-size:15px}
+/* credentials band */
+.creds{background:var(--ink);color:var(--bone);padding:clamp(60px,10vh,130px) var(--pad)}
+.creds-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;text-align:center}
+.creds-grid .c b{font-family:var(--display);font-weight:600;font-size:clamp(40px,6vw,84px);color:var(--honey);letter-spacing:-0.04em;display:block;line-height:0.9}
+.creds-grid .c span{font-family:var(--display);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,241,234,.55);margin-top:14px;display:block}
+@media(max-width:900px){.ab-hero{grid-template-columns:1fr}.ab-portrait{height:80vw}.tl-row{grid-template-columns:1fr;gap:8px}.vals-grid{grid-template-columns:1fr}.creds-grid{grid-template-columns:1fr 1fr;gap:36px}}
+</style>
+</head>
+<body data-page="about">
+
+<header class="ab-hero">
+  <div>
+    <span class="idx" data-hero>02 — About</span>
+    <h1 class="clip" data-hero>Not a résumé.<br>A <em>calling</em>.</h1>
+  </div>
+  <p class="lead reveal d1" data-hero>From a small-town clinic to international stages — the story of a doctor who refused to accept diabetes as destiny.</p>
+</header>
+
+<div class="ab-portrait frame hoverable" data-parallax="0.05"><img src="assets/img/real/consultation.webp" alt="Dr. Bhavesh Chaudhary" onerror="this.remove()"></div>
+
+<section class="ab-intro">
+  <p class="reveal">He grew up watching diabetes quietly reshape the people he loved. He became a doctor to <em>fight back</em> — and spent two decades proving that the disease could be <em>reversed</em>, not merely survived.</p>
+</section>
+
+<section class="tl">
+  <div class="tl-head">
+    <h2 class="reveal">The <em>journey</em>,<br>year by year.</h2>
+    <p class="lead reveal d1" style="max-width:300px">Two decades of learning, building and proving what’s possible.</p>
+  </div>
+  <div class="tl-row reveal"><div class="yr">2003</div><div><h3>The foundation</h3><p>Graduates in medicine with a growing conviction that lifestyle, not just pharmacology, holds the key to metabolic health.</p></div></div>
+  <div class="tl-row reveal"><div class="yr">2009</div><div><h3>First reversals</h3><p>Begins documenting early diabetes remission cases — the data that would shape an entire methodology.</p></div></div>
+  <div class="tl-row reveal"><div class="yr">2014</div><div><h3>The Reversal Method™</h3><p>Formalises a structured, evidence-based protocol around nutrition, movement, sleep and stress.</p></div></div>
+  <div class="tl-row reveal"><div class="yr">2019</div><div><h3>On the world stage</h3><p>Takes the message global — TEDx talks, international conferences and national media.</p></div></div>
+  <div class="tl-row reveal"><div class="yr">2024</div><div><h3>The Academy</h3><p>Launches a luxury learning platform, scaling reversal education to thousands across 38 countries.</p></div></div>
+</section>
+
+<section class="vals">
+  <div class="vals-head">
+    <p class="eyebrow reveal">What guides the work</p>
+    <h2 class="reveal d1" style="margin-top:18px">Five beliefs, held without compromise.</h2>
+  </div>
+  <div class="vals-grid">
+    <div class="vcard reveal"><span class="vn">01</span><h3>Cause over symptom</h3><p>Treat the root of metabolic dysfunction — not just the numbers on a chart.</p></div>
+    <div class="vcard reveal d1"><span class="vn">02</span><h3>Evidence, always</h3><p>Every recommendation earns its place through research and measured outcomes.</p></div>
+    <div class="vcard reveal d2"><span class="vn">03</span><h3>The whole human</h3><p>Food, movement, sleep, stress and meaning — health is never one-dimensional.</p></div>
+    <div class="vcard reveal d3"><span class="vn">04</span><h3>Dignity in care</h3><p>No shame, no fear — only partnership, patience and genuine understanding.</p></div>
+    <div class="vcard reveal d4"><span class="vn">05</span><h3>Knowledge is freedom</h3><p>An educated patient is an empowered one. Teaching is the multiplier of healing.</p></div>
+    <div class="vcard reveal d5" style="justify-content:flex-end"><span class="vn" style="color:var(--honey)">→</span><h3>Join the movement</h3><p><a href="consultation.html" class="btn-ghost" style="font-family:var(--display);font-size:13px">Book a consultation</a></p></div>
+  </div>
+</section>
+
+<section class="creds">
+  <div class="creds-grid">
+    <div class="c reveal"><b><span data-count="22" data-suffix="+">22+</span></b><span>Years in practice</span></div>
+    <div class="c reveal d1"><b><span data-count="15000" data-suffix="+">15,000+</span></b><span>Patients guided</span></div>
+    <div class="c reveal d2"><b><span data-count="40" data-suffix="+">40+</span></b><span>Publications &amp; papers</span></div>
+    <div class="c reveal d3"><b><span data-count="180" data-suffix="+">180+</span></b><span>Keynotes delivered</span></div>
+  </div>
+</section>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

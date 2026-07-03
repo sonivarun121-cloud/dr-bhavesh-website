@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="Get in touch — clinic location, hours, social channels and frequently asked questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== CONTACT ===== */
+.ct-head{padding:clamp(150px,22vh,280px) var(--pad) clamp(40px,6vh,70px);max-width:1100px}
+.ct-head .idx{font-family:var(--accent);font-style:italic;font-size:clamp(18px,2vw,26px);color:var(--jade);display:block;margin-bottom:18px}
+.ct-head h1{font-family:var(--display);font-weight:500;font-size:clamp(46px,9vw,160px);letter-spacing:-0.05em;line-height:0.85}
+.ct-head h1 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.ct-head .lead{max-width:540px;margin-top:28px}
+/* contact cards */
+.ct-cards{padding:0 var(--pad) clamp(50px,7vh,90px);display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.ct-card{background:var(--bone);padding:38px 30px;min-height:200px;display:flex;flex-direction:column;transition:background .4s}
+.ct-card:hover{background:var(--bone-2)}
+.ct-card .ic{font-size:24px;margin-bottom:auto}
+.ct-card .k{font-family:var(--display);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--jade);margin-bottom:8px}
+.ct-card .v{font-family:var(--display);font-weight:500;font-size:17px;line-height:1.4;letter-spacing:-0.01em}
+.ct-card .v span{display:block;font-family:var(--sans);font-weight:400;font-size:14px;color:var(--muted);margin-top:4px}
+/* split: form + map */
+.ct-split{display:grid;grid-template-columns:1fr 1fr}
+.ct-form{padding:clamp(60px,9vh,120px) clamp(30px,5vw,90px);background:var(--forest);color:var(--bone)}
+.ct-form h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,3.6vw,52px);letter-spacing:-0.035em;line-height:1;margin-bottom:14px}
+.ct-form h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.ct-form p{color:rgba(243,241,234,.7);margin-bottom:36px;max-width:420px}
+.ct-form .field label{color:rgba(243,241,234,.6)}
+.ct-form .field input,.ct-form .field select,.ct-form .field textarea{background:rgba(243,241,234,.06);border:1px solid var(--line-dk-soft);color:var(--bone)}
+.ct-form .field input::placeholder,.ct-form .field textarea::placeholder{color:rgba(243,241,234,.4)}
+.ct-form .field input:focus,.ct-form .field textarea:focus,.ct-form .field select:focus{border-color:var(--honey)}
+.ct-map{position:relative;min-height:520px;overflow:hidden}
+.ct-map .frame{position:absolute;inset:0;border-radius:0}
+.ct-map .pin{position:absolute;z-index:4;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;color:var(--bone)}
+.ct-map .pin .dot{width:22px;height:22px;border-radius:50%;background:var(--honey);margin:0 auto 14px;box-shadow:0 0 0 8px rgba(211,154,78,.3),0 0 0 18px rgba(211,154,78,.15)}
+.ct-map .pin .lbl{background:rgba(12,23,18,.8);backdrop-filter:blur(6px);border-radius:var(--r-sm);padding:14px 20px}
+.ct-map .pin .lbl b{font-family:var(--display);font-weight:500;font-size:16px;display:block}
+.ct-map .pin .lbl span{font-size:13px;color:rgba(243,241,234,.7)}
+/* field reuse */
+.field{margin-bottom:22px}
+.field label{font-family:var(--display);font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:10px}
+.field input,.field textarea{width:100%;border-radius:var(--r-sm);padding:15px 18px;font-family:inherit;font-size:15px;outline:none;transition:border-color .3s}
+.field textarea{resize:vertical;min-height:100px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+/* hours */
+.hours{padding:clamp(70px,11vh,150px) var(--pad)}
+.hours-in{display:grid;grid-template-columns:0.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hours h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.4vw,60px);letter-spacing:-0.035em;line-height:1}
+.hours h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.hours-list .h{display:flex;justify-content:space-between;padding:18px 0;border-top:1px solid var(--line);font-size:16px}
+.hours-list .h:last-child{border-bottom:1px solid var(--line)}
+.hours-list .h .d{font-family:var(--display);font-weight:500}
+.hours-list .h .t{color:var(--muted)}
+.hours-list .h.closed .t{color:var(--honey-2)}
+/* social */
+.social{background:var(--bone-2);padding:clamp(60px,9vh,110px) var(--pad);text-align:center}
+.social .label{margin-bottom:30px}
+.social-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.social-row a{display:flex;align-items:center;gap:10px;background:var(--bone);border:1px solid var(--line);border-radius:40px;padding:14px 26px;font-family:var(--display);font-weight:500;transition:all .35s}
+.social-row a:hover{background:var(--forest);color:var(--bone);border-color:var(--forest);transform:translateY(-3px)}
+/* faq */
+.ct-faq{padding:clamp(70px,11vh,150px) var(--pad)}
+.ct-faq h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.6vw,60px);letter-spacing:-0.035em;margin-bottom:44px;text-align:center}
+.ct-faq h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.ct-faq .w{max-width:880px;margin:0 auto}
+.ct-faq details{border-top:1px solid var(--line)}
+.ct-faq details:last-child{border-bottom:1px solid var(--line)}
+.ct-faq summary{list-style:none;cursor:pointer;padding:26px 0;display:flex;justify-content:space-between;gap:20px;font-family:var(--display);font-weight:500;font-size:clamp(17px,1.9vw,23px)}
+.ct-faq summary::-webkit-details-marker{display:none}
+.ct-faq summary .pl{color:var(--honey);transition:transform .4s var(--ease)}
+.ct-faq details[open] summary .pl{transform:rotate(45deg)}
+.ct-faq p{padding:0 0 28px;color:var(--muted);line-height:1.85;max-width:700px}
+@media(max-width:980px){.ct-cards{grid-template-columns:1fr 1fr}.ct-split{grid-template-columns:1fr}.hours-in{grid-template-columns:1fr;gap:30px}.frow{grid-template-columns:1fr}.ct-map{min-height:60vw}}
+@media(max-width:560px){.ct-cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-page="contact">
+
+<header class="ct-head">
+  <span class="idx" data-hero>11 — Contact</span>
+  <h1 class="clip" data-hero>Let’s <em>talk</em>.</h1>
+  <p class="lead reveal d1" data-hero>Whether you’re a patient, a clinician, a journalist or an event host — we’d love to hear from you.</p>
+</header>
+
+<section class="ct-cards">
+  <div class="ct-card reveal"><div class="ic">📍</div><div class="k">Visit</div><div class="v">The Reversal Clinic<span>Bodakdev, Ahmedabad, Gujarat 380054</span></div></div>
+  <div class="ct-card reveal d1"><div class="ic">✉️</div><div class="k">Email</div><div class="v">Care<span>care@drbhaveshchaudhary.com</span></div></div>
+  <div class="ct-card reveal d2"><div class="ic">📞</div><div class="k">Call</div><div class="v">Reception<span>+91 90000 00000</span></div></div>
+  <div class="ct-card reveal d3"><div class="ic">🎙️</div><div class="k">Press</div><div class="v">Media enquiries<span>press@drbhaveshchaudhary.com</span></div></div>
+</section>
+
+<section class="ct-split">
+  <div class="ct-form">
+    <p class="eyebrow" style="color:var(--honey)">Send a message</p>
+    <h2 style="margin-top:14px">Write to <em>us</em>.</h2>
+    <p>Fill in the form and the right person on our team will get back to you within one business day.</p>
+    <form onsubmit="return false">
+      <div class="frow"><div class="field"><label>Name</label><input type="text" placeholder="Your name"></div><div class="field"><label>Email</label><input type="email" placeholder="you@email.com"></div></div>
+      <div class="field"><label>Subject</label><input type="text" placeholder="How can we help?"></div>
+      <div class="field"><label>Message</label><textarea placeholder="Your message…"></textarea></div>
+      <button class="btn btn-honey" style="width:100%;justify-content:center" onclick="this.textContent='Message sent ✓'">Send message <span class="arw">→</span></button>
+    </form>
+  </div>
+  <div class="ct-map">
+    <div class="frame" data-tone="ink"><img src="assets/img/real/portrait.webp" alt="Clinic location" loading="lazy" onerror="this.remove()"><div class="veil soft"></div></div>
+    <div class="pin"><div class="dot"></div><div class="lbl"><b>The Reversal Clinic</b><span>Bodakdev, Ahmedabad</span></div></div>
+  </div>
+</section>
+
+<section class="hours">
+  <div class="hours-in">
+    <div class="reveal"><p class="eyebrow">Visiting hours</p><h2 style="margin-top:16px">When we’re <em>open</em>.</h2></div>
+    <div class="hours-list reveal d1">
+      <div class="h"><span class="d">Monday – Friday</span><span class="t">9:00 AM – 6:00 PM</span></div>
+      <div class="h"><span class="d">Saturday</span><span class="t">10:00 AM – 2:00 PM</span></div>
+      <div class="h closed"><span class="d">Sunday</span><span class="t">Closed</span></div>
+      <div class="h"><span class="d">Online consultations</span><span class="t">Daily, by appointment</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="social">
+  <p class="label reveal">Follow the journey</p>
+  <div class="social-row reveal d1">
+    <a href="#">📷 Instagram</a><a href="#">▶ YouTube</a><a href="#">in LinkedIn</a><a href="#">✕ Twitter</a>
+  </div>
+</section>
+
+<section class="ct-faq">
+  <h2 class="reveal">Quick <em>answers</em></h2>
+  <div class="w">
+    <details class="reveal" open><summary>Do you offer online consultations? <span class="pl">+</span></summary><p>Yes — we consult with patients across the world via secure video. You can book one on the consultation page.</p></details>
+    <details class="reveal d1"><summary>Can you really reverse type 2 diabetes? <span class="pl">+</span></summary><p>For many people with type 2 diabetes, structured lifestyle change can lead to remission. Results vary, and everything is done under medical supervision.</p></details>
+    <details class="reveal d2"><summary>How do I invite Dr. Bhavesh to speak? <span class="pl">+</span></summary><p>Please email press@drbhaveshchaudhary.com or use the form above with details of your event.</p></details>
+    <details class="reveal d3"><summary>Where is the clinic located? <span class="pl">+</span></summary><p>We’re in Bodakdev, Ahmedabad, Gujarat. Full address and hours are listed above.</p></details>
+  </div>
+</section>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

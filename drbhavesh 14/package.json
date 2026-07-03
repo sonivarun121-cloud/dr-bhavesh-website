@@ -1,0 +1,13 @@
+{
+  "name": "drbhavesh-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dr. Bhavesh Chaudhary \u2014 premium website with a real admin panel (Node backend, secure login, saved database). No external dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>The Academy — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="A luxury learning platform — courses, membership, certificates and a student experience for clinicians and patients.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== ACADEMY — luxury learning platform ===== */
+.ac-hero{min-height:92vh;display:grid;grid-template-rows:1fr auto;padding:clamp(140px,18vh,220px) var(--pad) clamp(40px,6vh,80px);position:relative;overflow:hidden}
+.ac-hero .bg{position:absolute;inset:0;z-index:0}
+.ac-hero .bg .ph{position:absolute;inset:0}
+.ac-hero .bg .veil{position:absolute;inset:0;background:linear-gradient(to top,var(--warm-white) 8%,rgba(250,248,243,.5) 45%,rgba(250,248,243,.2))}
+.ac-hero .top{position:relative;z-index:2;align-self:center}
+.ac-hero h1{font-family:var(--serif);font-size:clamp(54px,11vw,200px);font-weight:300;line-height:0.84;letter-spacing:-0.03em}
+.ac-hero .top .lead{max-width:520px;margin-top:34px}
+.ac-hero .meta{position:relative;z-index:2;display:flex;gap:50px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px}
+.ac-hero .meta .m b{font-family:var(--serif);font-size:clamp(26px,3vw,40px);display:block}
+.ac-hero .meta .m span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--light)}
+/* categories */
+.cats{padding:clamp(70px,10vh,130px) var(--pad)}
+.cats-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:50px}
+.cats-head h2{font-family:var(--serif);font-size:clamp(32px,4.5vw,64px);line-height:0.96}
+.cat-row{display:flex;gap:14px;flex-wrap:wrap}
+.cat{font-size:12px;letter-spacing:.06em;padding:12px 22px;border:1px solid var(--line);border-radius:40px;color:var(--medium);transition:all .4s var(--ease)}
+.cat:hover,.cat.on{background:var(--graphite);color:var(--ivory);border-color:var(--graphite)}
+/* featured program */
+.feat{display:grid;grid-template-columns:1fr 1fr;min-height:80vh;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat .media{position:relative;overflow:hidden;min-height:420px}
+.feat .media .ph{position:absolute;inset:0}
+.feat .media .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.feat .media .badge{z-index:3}
+.feat .media .badge{position:absolute;top:28px;left:28px;z-index:3;background:var(--copper);color:#fff;font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:9px 16px;border-radius:30px}
+.feat .body{padding:clamp(48px,6vw,100px);display:flex;flex-direction:column;justify-content:center;background:var(--ivory)}
+.feat .body .k{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.feat .body h3{font-family:var(--serif);font-size:clamp(32px,3.8vw,58px);line-height:1.04;margin-bottom:24px}
+.feat .body p{font-size:16px;line-height:1.85;color:var(--medium);margin-bottom:30px;max-width:480px}
+.feat .body .row{display:flex;gap:36px;margin-bottom:36px;flex-wrap:wrap}
+.feat .body .row div b{font-family:var(--serif);font-size:24px;display:block}
+.feat .body .row div span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--light)}
+/* course grid */
+.courses{padding:clamp(70px,10vh,130px) var(--pad)}
+.courses-head{margin-bottom:54px}
+.courses-head h2{font-family:var(--serif);font-size:clamp(32px,4.5vw,64px);line-height:0.96;margin-top:16px}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.ccard{display:flex;flex-direction:column;transition:transform .5s var(--ease)}
+.ccard:hover{transform:translateY(-8px)}
+.ccard .thumb{aspect-ratio:4/5;margin-bottom:24px;position:relative;overflow:hidden}
+.ccard .thumb .ph{position:absolute;inset:0}
+.ccard .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .8s var(--ease)}
+.ccard:hover .thumb img{transform:scale(1.06)}
+.ccard .thumb .lvl{position:absolute;top:18px;left:18px;z-index:3;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(27,26,24,.55);backdrop-filter:blur(6px);padding:7px 13px;border-radius:30px}
+.ccard .cmeta{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.ccard h3{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.12;margin-bottom:12px}
+.ccard p{font-size:14px;line-height:1.75;color:var(--medium);margin-bottom:18px}
+.ccard .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid var(--line)}
+.ccard .foot .px{font-family:var(--serif);font-size:22px}
+.ccard .foot .go{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--medium)}
+/* dashboard concept */
+.dash{background:var(--graphite);color:var(--ivory);padding:clamp(70px,10vh,140px) var(--pad)}
+.dash-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:56px}
+.dash-head h2{font-family:var(--serif);font-size:clamp(34px,5vw,76px);line-height:0.94}
+.dash-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+.panel{background:var(--graphite-2);border:1px solid var(--line-light);border-radius:6px;padding:clamp(28px,3vw,44px)}
+.panel h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+.prog{margin-bottom:24px}
+.prog .ph2{display:flex;justify-content:space-between;font-size:14px;margin-bottom:10px;color:rgba(255,255,255,.8)}
+.prog .track{height:5px;background:rgba(255,255,255,.1);border-radius:5px;overflow:hidden}
+.prog .fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--copper));width:0;border-radius:5px;transition:width 1.6s var(--ease)}
+.prog.in .fill{width:var(--w)}
+.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tile{background:var(--graphite);border:1px solid var(--line-light);border-radius:6px;padding:24px}
+.tile b{font-family:var(--serif);font-size:34px;display:block;line-height:1}
+.tile span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.cert{display:flex;align-items:center;gap:18px;padding:18px 0;border-top:1px solid var(--line-light)}
+.cert .ic{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold)}
+.cert div b{display:block;font-family:var(--serif);font-size:18px}
+.cert div span{font-size:12px;color:rgba(255,255,255,.5)}
+/* membership */
+.mem{padding:clamp(70px,10vh,140px) var(--pad)}
+.mem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line)}
+.tier{padding:clamp(36px,4vw,56px);border-right:1px solid var(--line);display:flex;flex-direction:column}
+.tier:last-child{border-right:none}
+.tier.hl{background:var(--graphite);color:var(--ivory)}
+.tier .tn{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.tier .tp{font-family:var(--serif);font-size:clamp(40px,4vw,60px);line-height:1;margin-bottom:8px}
+.tier .tp small{font-size:14px;color:var(--light)}
+.tier ul{list-style:none;margin:28px 0 32px}
+.tier li{font-size:14px;padding:11px 0;border-bottom:1px solid var(--line-soft);color:var(--medium)}
+.tier.hl li{border-color:var(--line-light);color:rgba(255,255,255,.7)}
+.tier .btn{margin-top:auto}
+@media(max-width:860px){.ac-hero h1{font-size:clamp(48px,15vw,90px)}.feat{grid-template-columns:1fr}.feat .media{min-height:62vw}.cgrid{grid-template-columns:1fr}.dash-grid{grid-template-columns:1fr}.mem-grid{grid-template-columns:1fr}.tier{border-right:none;border-bottom:1px solid var(--line)}.tier:last-child{border-bottom:none}}
+</style>
+</head>
+<body data-page="academy">
+
+<header class="ac-hero">
+  <div class="bg"><div class="ph duo" data-parallax="0.04" data-label="Learning · cinematic"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1600&q=80" alt="Learning at the Academy" loading="lazy" onerror="this.onerror=null;this.src='assets/img/real/speaking.webp'"></div><div class="veil"></div></div>
+  <div class="top">
+    <p class="eyebrow reveal" data-hero style="margin-bottom:28px">05 — The Academy</p>
+    <h1><span class="clip" data-hero>Learn the</span><br><span class="clip" data-hero style="font-style:italic;color:var(--medium)">science of reversal.</span></h1>
+    <p class="lead reveal d1" data-hero>A luxury learning platform where clinicians, patients and the curious master the principles of metabolic health — taught by the physician who lives them.</p>
+    <p class="reveal d1" data-hero style="margin-top:18px;font-size:15px;opacity:.85">Already enrolled? <a href="/learn/" style="color:var(--honey,#D39A4E);text-decoration:underline;text-underline-offset:3px;font-weight:600">Sign in to your courses →</a></p>
+  </div>
+  <div class="meta reveal d2" data-hero>
+    <div class="m"><b><span data-count="24">24</span></b><span>Courses &amp; programs</span></div>
+    <div class="m"><b><span data-count="12000" data-suffix="+">12,000+</span></b><span>Students enrolled</span></div>
+    <div class="m"><b><span data-count="38">38</span></b><span>Countries reached</span></div>
+    <div class="m"><b>4.9</b><span>Average rating</span></div>
+  </div>
+</header>
+
+<section class="cats">
+  <div class="cats-head">
+    <div><p class="section-label reveal">Explore</p><h2 class="reveal d1">Course categories</h2></div>
+  </div>
+  <div class="cat-row reveal d1">
+    <span class="cat on">All</span><span class="cat">Diabetes Reversal</span><span class="cat">Clinical Training</span><span class="cat">Nutrition</span><span class="cat">Lifestyle</span><span class="cat">For Patients</span><span class="cat">For Doctors</span><span class="cat">Masterclasses</span>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="media lift" data-hover><div class="ph copper" data-parallax="0.05" data-label="Flagship program"><img src="assets/img/real/teaching.webp" alt="The Reversal Method flagship program" loading="lazy" onerror="this.remove()"></div><span class="badge">Flagship Program</span></div>
+  <div class="body">
+    <p class="k reveal">Featured</p>
+    <h3 class="reveal d1">The Reversal Method™<br>Complete Program</h3>
+    <p class="reveal d2">The definitive 12-week journey from diagnosis to metabolic freedom — the exact protocol used in clinic, now guided week by week with video, tools and community.</p>
+    <div class="row reveal d3">
+      <div><b>12 weeks</b><span>Guided</span></div>
+      <div><b>48 lessons</b><span>Video</span></div>
+      <div><b>Certificate</b><span>On completion</span></div>
+    </div>
+    <div class="reveal d4"><a href="course.html" class="btn btn-solid">Explore the program <span class="arw">&rarr;</span></a></div>
+  </div>
+</section>
+
+<section class="courses">
+  <div class="courses-head">
+    <p class="section-label reveal">Programs</p>
+    <h2 class="reveal d1">Featured courses</h2>
+  </div>
+  <div class="cgrid">
+    <div role="button" tabindex="0" class="ccard reveal" data-hover data-buy="reversal-method"><div class="thumb ph lift"><img src="assets/img/real/cgm-monitor.webp" alt="The Reversal Method" loading="lazy" onerror="this.remove()"><span class="lvl">Patients</span></div><div class="cmeta">Diabetes Reversal · 12 weeks</div><h3>The Reversal Method™</h3><p>From diagnosis to freedom — the complete metabolic reset, guided.</p><div class="foot"><span class="px">₹ 14,999</span><span class="go">Enroll ↗</span></div></div>
+    <div role="button" tabindex="0" class="ccard reveal d1" data-hover data-buy="clinicians"><div class="thumb ph copper lift"><img src="assets/img/real/teaching.webp" alt="Reversal for Clinicians" loading="lazy" onerror="this.remove()"><span class="lvl">Doctors</span></div><div class="cmeta">Clinical Training · 8 weeks</div><h3>Reversal for Clinicians</h3><p>A practitioner's certification in evidence-based metabolic medicine.</p><div class="foot"><span class="px">₹ 39,999</span><span class="go">Enroll ↗</span></div></div>
+    <div role="button" tabindex="0" class="ccard reveal d2" data-hover data-buy="eating-metabolism"><div class="thumb ph duo lift"><img src="assets/img/real/salad-bowl.webp" alt="Eating for Metabolism" loading="lazy" onerror="this.remove()"><span class="lvl">Everyone</span></div><div class="cmeta">Nutrition · 4 weeks</div><h3>Eating for Metabolism</h3><p>Build a sustainable, joyful way of eating that heals insulin resistance.</p><div class="foot"><span class="px">₹ 6,999</span><span class="go">Enroll ↗</span></div></div>
+    <div role="button" tabindex="0" class="ccard reveal" data-hover data-buy="sleep-stress-sugar"><div class="thumb ph lift"><img src="assets/img/real/meal-plan.webp" alt="Sleep, Stress and Sugar" loading="lazy" onerror="this.remove()"><span class="lvl">Patients</span></div><div class="cmeta">Lifestyle · 6 weeks</div><h3>Sleep, Stress &amp; Sugar</h3><p>The hidden metabolic levers — and how to master them at home.</p><div class="foot"><span class="px">₹ 5,499</span><span class="go">Enroll ↗</span></div></div>
+    <div role="button" tabindex="0" class="ccard reveal d1" data-hover data-buy="movement-medicine"><div class="thumb ph copper lift"><img src="assets/img/real/fitness-flatlay.webp" alt="Movement as Medicine" loading="lazy" onerror="this.remove()"><span class="lvl">Masterclass</span></div><div class="cmeta">Masterclass · 3 hours</div><h3>Movement as Medicine</h3><p>Exercise programming for insulin sensitivity, for every body.</p><div class="foot"><span class="px">₹ 2,999</span><span class="go">Enroll ↗</span></div></div>
+    <div role="button" tabindex="0" class="ccard reveal d2" data-hover data-buy="deprescribing"><div class="thumb ph duo lift"><img src="assets/img/real/glucometer.jpg" alt="Deprescribing Safely" loading="lazy" onerror="this.remove()"><span class="lvl">Doctors</span></div><div class="cmeta">Clinical · Self-paced</div><h3>Deprescribing Safely</h3><p>The clinical art of tapering medication as reversal progresses.</p><div class="foot"><span class="px">₹ 12,999</span><span class="go">Enroll ↗</span></div></div>
+  </div>
+</section>
+
+<section class="dash on-dark">
+  <div class="dash-head">
+    <div><p class="section-label reveal" style="color:var(--gold)">The Experience</p><h2 class="reveal d1">Your learning,<br>beautifully tracked.</h2></div>
+    <p class="reveal d2" style="max-width:340px;color:rgba(255,255,255,.6);font-size:15px;line-height:1.85">Every student gets a calm, focused dashboard — progress, downloads, certificates and a private community.</p>
+  </div>
+  <div class="dash-grid">
+    <div class="panel reveal">
+      <h4>Your Progress</h4>
+      <div class="prog" style="--w:78%"><div class="ph2"><span>The Reversal Method™</span><span>78%</span></div><div class="track"><div class="fill"></div></div></div>
+      <div class="prog" style="--w:45%"><div class="ph2"><span>Eating for Metabolism</span><span>45%</span></div><div class="track"><div class="fill"></div></div></div>
+      <div class="prog" style="--w:92%"><div class="ph2"><span>Sleep, Stress &amp; Sugar</span><span>92%</span></div><div class="track"><div class="fill"></div></div></div>
+      <div class="subgrid" style="margin-top:30px">
+        <div class="tile"><b>146</b><span>Lessons done</span></div>
+        <div class="tile"><b>21</b><span>Day streak</span></div>
+      </div>
+    </div>
+    <div class="panel reveal d1">
+      <h4>Certificates &amp; Downloads</h4>
+      <div class="cert"><div class="ic">✓</div><div><b>Reversal Foundations</b><span>Issued · March 2026</span></div></div>
+      <div class="cert"><div class="ic">↓</div><div><b>Metabolic Meal Guide.pdf</b><span>2.4 MB · Download</span></div></div>
+      <div class="cert"><div class="ic">↓</div><div><b>90-Day Tracker.pdf</b><span>1.1 MB · Download</span></div></div>
+      <div class="cert"><div class="ic">★</div><div><b>Community access</b><span>Live Q&amp;A every Thursday</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="mem">
+  <div class="courses-head" style="margin-bottom:48px">
+    <p class="section-label reveal">Membership</p>
+    <h2 class="reveal d1" style="font-family:var(--serif);font-size:clamp(32px,4.5vw,64px);margin-top:16px;line-height:0.96">Join the movement</h2>
+  </div>
+  <div class="mem-grid">
+    <div class="tier reveal"><div class="tn">Explorer</div><div class="tp">Free</div><ul><li>Knowledge Library access</li><li>Selected free lessons</li><li>Monthly newsletter</li><li>Community previews</li></ul><a href="consultation.html" class="btn btn-line">Start free</a></div>
+    <div class="tier hl reveal d1"><div class="tn">Member</div><div class="tp">₹ 1,499<small>/mo</small></div><ul><li>All courses included</li><li>Certificates &amp; downloads</li><li>Live Q&amp;A every week</li><li>Private community</li><li>Progress dashboard</li></ul><a href="consultation.html" class="btn btn-line">Become a member</a></div>
+    <div class="tier reveal d2"><div class="tn">Clinician</div><div class="tp">₹ 4,999<small>/mo</small></div><ul><li>Everything in Member</li><li>Clinical certifications</li><li>Case study library</li><li>Protocol toolkits</li><li>Mentorship circle</li></ul><a href="consultation.html" class="btn btn-line">Apply now</a></div>
+  </div>
+</section>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/payments.js"></script>
+<script src="assets/js/cms.js"></script>
+<script>
+var pio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');pio.unobserve(e.target);}});},{threshold:0.4});
+document.querySelectorAll('.prog').forEach(function(p){pio.observe(p);});
+</script>
+</body>
+</html>

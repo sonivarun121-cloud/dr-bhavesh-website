@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Knowledge Library — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="A premium magazine of diabetes, nutrition, lifestyle, research and wellness.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== KNOWLEDGE LIBRARY (magazine) ===== */
+.kl-mast{padding:clamp(140px,20vh,250px) var(--pad) clamp(30px,4vh,50px);text-align:center;border-bottom:1px solid var(--ink)}
+.kl-mast .idx{font-family:var(--accent);font-style:italic;font-size:clamp(16px,1.8vw,24px);color:var(--jade);display:block;margin-bottom:14px}
+.kl-mast h1{font-family:var(--display);font-weight:500;font-size:clamp(46px,11vw,200px);letter-spacing:-0.05em;line-height:0.82}
+.kl-mast .sub{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:24px;font-family:var(--display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.kl-mast .sub span::after{content:'\2022';margin-left:18px;color:var(--honey)}
+.kl-mast .sub span:last-child::after{content:''}
+/* sticky filter */
+.kl-filter{position:sticky;top:0;z-index:600;background:rgba(243,241,234,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;gap:10px;overflow-x:auto;padding:16px var(--pad)}
+.kl-filter a{font-family:var(--display);font-size:13.5px;font-weight:500;padding:9px 18px;border-radius:30px;white-space:nowrap;transition:all .35s}
+.kl-filter a:hover,.kl-filter a.on{background:var(--forest);color:var(--bone)}
+/* cover story */
+.kl-cover{padding:clamp(50px,8vh,100px) var(--pad)}
+.kl-cover-in{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:clamp(440px,72vh,720px);display:flex;align-items:flex-end;padding:clamp(34px,5vw,70px);color:var(--bone)}
+.kl-cover-in .frame{position:absolute;inset:0;border-radius:var(--r-lg)}
+.kl-cover-in .frame .veil{background:linear-gradient(to top,rgba(12,23,18,.92),rgba(12,23,18,.1) 70%)}
+.kl-cover-in .c{position:relative;z-index:4;max-width:760px}
+.kl-cover-in .cat{font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;background:var(--honey);color:var(--ink);padding:7px 14px;border-radius:30px}
+.kl-cover-in h2{font-family:var(--accent);font-style:italic;font-weight:300;font-size:clamp(30px,4.6vw,68px);line-height:1.08;letter-spacing:-0.01em;margin:22px 0 16px}
+.kl-cover-in p{color:rgba(243,241,234,.82);max-width:540px;line-height:1.7;margin-bottom:22px}
+.kl-cover-in .by{font-family:var(--display);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(243,241,234,.6)}
+/* article grid */
+.kl-grid-sec{padding:0 var(--pad) clamp(50px,8vh,90px)}
+.kl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 30px}
+.art{display:block}
+.art .thumb{height:280px;border-radius:var(--r);margin-bottom:20px}
+.art .cat{font-family:var(--display);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--jade)}
+.art h3{font-family:var(--accent);font-style:italic;font-weight:400;font-size:clamp(22px,2.2vw,30px);line-height:1.18;letter-spacing:-0.01em;margin:10px 0 10px}
+.art p{font-size:14px;color:var(--muted);line-height:1.6}
+.art .rt{margin-top:14px;font-family:var(--display);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.art:hover h3{color:var(--pine)}
+/* long-read band */
+.kl-long{background:var(--ink);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.kl-long h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,4vw,56px);letter-spacing:-0.03em;margin-bottom:50px}
+.kl-long h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.kl-long-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.lread{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:center;padding:24px;border:1px solid var(--line-dk-soft);border-radius:var(--r);transition:background .4s}
+.lread:hover{background:#13231b}
+.lread .li{height:130px;border-radius:var(--r-sm)}
+.lread .cat{font-family:var(--display);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--honey)}
+.lread h3{font-family:var(--display);font-weight:500;font-size:18px;line-height:1.25;margin-top:8px}
+/* video row */
+.kl-vid{padding:clamp(60px,9vh,120px) var(--pad)}
+.kl-vid h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,4vw,56px);letter-spacing:-0.03em;margin-bottom:40px}
+.kl-vid h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.vrow{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.vcard{position:relative;border-radius:var(--r);overflow:hidden;height:240px;display:flex;align-items:center;justify-content:center;color:var(--bone)}
+.vcard .frame{position:absolute;inset:0;border-radius:var(--r)}
+.vcard .frame .veil{background:rgba(12,23,18,.45)}
+.vcard .play{position:relative;z-index:4;width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(243,241,234,.7);display:flex;align-items:center;justify-content:center;transition:background .4s}
+.vcard:hover .play{background:var(--honey);color:var(--ink);border-color:var(--honey)}
+.vcard .vt{position:absolute;z-index:4;bottom:18px;left:18px;font-family:var(--display);font-weight:500;font-size:15px}
+/* newsletter */
+.kl-news{background:var(--forest);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad);text-align:center}
+.kl-news h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,5vw,72px);letter-spacing:-0.035em;line-height:0.96;max-width:16ch;margin:0 auto 16px}
+.kl-news h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.kl-news p{color:rgba(243,241,234,.7);max-width:440px;margin:0 auto 30px}
+.kl-news form{display:flex;gap:12px;max-width:480px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.kl-news input{flex:1;min-width:220px;background:rgba(243,241,234,.08);border:1px solid var(--line-dk-soft);border-radius:40px;padding:16px 24px;color:var(--bone);font-family:inherit;outline:none}
+.kl-news input::placeholder{color:rgba(243,241,234,.5)}
+@media(max-width:980px){.kl-grid{grid-template-columns:1fr 1fr}.kl-long-grid{grid-template-columns:1fr}.vrow{grid-template-columns:1fr}}
+@media(max-width:640px){.kl-grid{grid-template-columns:1fr}.lread{grid-template-columns:1fr}.lread .li{height:46vw}}
+</style>
+</head>
+<body data-page="knowledge-library">
+
+<header class="kl-mast">
+  <span class="idx">07 — Knowledge Library</span>
+  <h1 class="clip" data-hero>The Journal</h1>
+  <div class="sub reveal d1"><span>Diabetes</span><span>Nutrition</span><span>Lifestyle</span><span>Research</span><span>Wellness</span></div>
+</header>
+
+<nav class="kl-filter">
+  <a class="on">All</a><a>Diabetes</a><a>Nutrition</a><a>Lifestyle</a><a>Research</a><a>Medical Articles</a><a>Videos</a><a>Case Studies</a><a>Wellness</a>
+</nav>
+
+<section class="kl-cover">
+  <div class="kl-cover-in reveal">
+    <div class="frame" data-parallax="0.04"><img src="assets/img/real/meal-plan.webp" alt="Cover story" loading="lazy" onerror="this.remove()"><div class="veil"></div></div>
+    <div class="c">
+      <span class="cat">Cover Story · Nutrition</span>
+      <h2>The plate that quietly reverses diabetes</h2>
+      <p>A deep dive into the metabolic plate — the simple, beautiful framework behind thousands of reversals.</p>
+      <span class="by">By Dr. Bhavesh Chaudhary · 9 min read</span>
+    </div>
+  </div>
+</section>
+
+<section class="kl-grid-sec">
+  <div class="kl-grid">
+    <a class="art reveal"><div class="thumb frame hoverable"><img src="assets/img/real/consultation.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Nutrition</span><h3>Carbs aren’t the enemy — timing is</h3><p>How when you eat can matter as much as what you eat.</p><div class="rt">6 min read</div></a>
+    <a class="art reveal d1"><div class="thumb frame hoverable" data-tone="jade"><img src="assets/img/real/salad-bowl.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Lifestyle</span><h3>The 9-minute walk that changes everything</h3><p>Why a short post-meal walk is metabolic magic.</p><div class="rt">4 min read</div></a>
+    <a class="art reveal d2"><div class="thumb frame hoverable" data-tone="ink"><img src="assets/img/real/teaching.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Research</span><h3>What the latest remission studies reveal</h3><p>A plain-language tour of the newest evidence.</p><div class="rt">11 min read</div></a>
+    <a class="art reveal"><div class="thumb frame hoverable" data-tone="honey"><img src="assets/img/real/cgm-monitor.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Wellness</span><h3>Sleep: the most underrated medicine</h3><p>How deep rest rewires blood sugar overnight.</p><div class="rt">7 min read</div></a>
+    <a class="art reveal d1"><div class="thumb frame hoverable"><img src="assets/img/real/meal-plan.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Case Study</span><h3>From 11.2 to 5.4 in seven months</h3><p>The anatomy of one remarkable reversal.</p><div class="rt">8 min read</div></a>
+    <a class="art reveal d2"><div class="thumb frame hoverable" data-tone="sand"><img src="assets/img/real/portrait.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Diabetes</span><h3>Understanding insulin resistance</h3><p>The quiet condition behind most type 2 diabetes.</p><div class="rt">10 min read</div></a>
+  </div>
+</section>
+
+<section class="kl-long">
+  <h2 class="reveal">Long <em>reads</em></h2>
+  <div class="kl-long-grid">
+    <a class="lread reveal"><div class="li frame"><img src="assets/img/real/fitness-flatlay.webp" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="cat">Medical Articles</span><h3>The metabolic origins of modern disease</h3></div></a>
+    <a class="lread reveal d1"><div class="li frame" data-tone="jade"><img src="assets/img/real/glucometer.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="cat">Nutrition</span><h3>Rebuilding the Indian plate for metabolic health</h3></div></a>
+    <a class="lread reveal"><div class="li frame" data-tone="honey"><img src="assets/img/real/consultation.webp" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="cat">Lifestyle</span><h3>Designing a day that heals you</h3></div></a>
+    <a class="lread reveal d1"><div class="li frame" data-tone="ink"><img src="assets/img/real/salad-bowl.webp" alt="" loading="lazy" onerror="this.remove()"></div><div><span class="cat">Research</span><h3>How we measure a true reversal</h3></div></a>
+  </div>
+</section>
+
+<section class="kl-vid">
+  <h2 class="reveal">Watch &amp; <em>learn</em></h2>
+  <div class="vrow">
+    <div class="vcard reveal"><div class="frame"><img src="assets/img/real/teaching.webp" alt="" loading="lazy" onerror="this.remove()"><div class="veil"></div></div><div class="play">▶</div><div class="vt">What is reversal, really?</div></div>
+    <div class="vcard reveal d1"><div class="frame" data-tone="jade"><img src="assets/img/real/cgm-monitor.webp" alt="" loading="lazy" onerror="this.remove()"><div class="veil"></div></div><div class="play">▶</div><div class="vt">A day on the reversal plate</div></div>
+    <div class="vcard reveal d2"><div class="frame" data-tone="ink"><img src="assets/img/real/meal-plan.webp" alt="" loading="lazy" onerror="this.remove()"><div class="veil"></div></div><div class="play">▶</div><div class="vt">Movement snacks explained</div></div>
+  </div>
+</section>
+
+<section class="kl-news">
+  <h2 class="reveal">Wisdom, to your <em>inbox</em>.</h2>
+  <p class="reveal d1">Join 40,000+ readers receiving one thoughtful piece on metabolic health each week.</p>
+  <form class="reveal d2" onsubmit="return false"><input type="email" placeholder="Your email address"><button class="btn btn-honey" onclick="this.textContent='Subscribed ✓'">Subscribe</button></form>
+</section>
+
+<script src="assets/js/main.js"></script>
+<script>
+(function(){var f=document.querySelectorAll('.kl-filter a');f.forEach(function(a){a.addEventListener('click',function(){f.forEach(function(x){x.classList.remove('on');});a.classList.add('on');});});})();
+</script>
+</body>
+</html>

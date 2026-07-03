@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Book a Consultation — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="Begin your reversal journey — book an online or in-person consultation with Dr. Bhavesh Chaudhary.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== CONSULTATION ===== */
+.bk{display:grid;grid-template-columns:0.85fr 1.15fr;min-height:100vh}
+.bk-aside{background:var(--forest);color:var(--bone);padding:clamp(110px,14vh,160px) clamp(30px,4vw,64px) clamp(50px,7vh,80px);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.bk-aside .bgimg{position:absolute;inset:0;opacity:.18}
+.bk-aside .bgimg .veil{background:linear-gradient(to bottom,rgba(14,59,46,.4),var(--forest))}
+.bk-aside .ac{position:relative;z-index:3}
+.bk-aside .idx{font-family:var(--accent);font-style:italic;color:var(--honey);font-size:clamp(18px,2vw,24px)}
+.bk-aside h1{font-family:var(--display);font-weight:500;font-size:clamp(36px,4.6vw,68px);letter-spacing:-0.04em;line-height:0.92;margin:16px 0 22px}
+.bk-aside h1 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.bk-aside .lead{color:rgba(243,241,234,.8);line-height:1.8;max-width:420px}
+.bk-steps{margin-top:auto;padding-top:50px;position:relative;z-index:3}
+.bk-steps .st{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line-dk-soft);align-items:center}
+.bk-steps .st .n{font-family:var(--accent);font-style:italic;font-size:22px;color:var(--honey);width:30px;flex-shrink:0}
+.bk-steps .st .t b{font-family:var(--display);font-weight:500;font-size:16px;display:block}
+.bk-steps .st .t span{font-size:13px;color:rgba(243,241,234,.6)}
+.bk-aside .trust{display:flex;gap:30px;margin-top:34px;position:relative;z-index:3}
+.bk-aside .trust div b{font-family:var(--display);font-weight:600;font-size:26px;color:var(--honey);display:block}
+.bk-aside .trust div span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(243,241,234,.6)}
+/* form side */
+.bk-main{padding:clamp(110px,14vh,160px) clamp(30px,5vw,90px) clamp(50px,7vh,90px);background:var(--bone)}
+.bk-main .label{margin-bottom:22px}
+.bk-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:40px}
+.mode{border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;cursor:pointer;transition:all .35s;text-align:center}
+.mode:hover{border-color:var(--jade)}
+.mode.on{background:var(--forest);color:var(--bone);border-color:var(--forest)}
+.mode .ic{font-size:22px;margin-bottom:10px}
+.mode b{font-family:var(--display);font-weight:500;font-size:15px;display:block}
+.mode span{font-size:12px;color:var(--muted)}
+.mode.on span{color:rgba(243,241,234,.7)}
+.field{margin-bottom:22px}
+.field label{font-family:var(--display);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:10px}
+.field input,.field select,.field textarea{width:100%;background:transparent;border:1px solid var(--line);border-radius:var(--r-sm);padding:15px 18px;font-family:inherit;font-size:15px;color:var(--ink);outline:none;transition:border-color .3s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--forest)}
+.field textarea{resize:vertical;min-height:90px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+/* date pick */
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+.slot{border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;text-align:center;cursor:pointer;font-family:var(--display);font-size:14px;transition:all .3s}
+.slot:hover{border-color:var(--jade)}
+.slot.on{background:var(--honey);border-color:var(--honey);color:var(--ink);font-weight:600}
+.bk-submit{margin-top:14px}
+/* confirm */
+.confirm{display:none;text-align:center;padding:clamp(40px,6vh,70px) 0}
+.confirm.show{display:block}
+.confirm .ck{width:84px;height:84px;border-radius:50%;background:var(--forest);color:var(--honey);display:flex;align-items:center;justify-content:center;font-size:38px;margin:0 auto 28px}
+.confirm h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,4vw,46px);letter-spacing:-0.03em;margin-bottom:14px}
+.confirm h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.confirm p{color:var(--muted);line-height:1.8;max-width:420px;margin:0 auto 10px}
+.confirm .card{background:var(--bone-2);border:1px solid var(--line);border-radius:var(--r);padding:24px;max-width:380px;margin:26px auto 0;text-align:left}
+.confirm .card .r{display:flex;justify-content:space-between;padding:9px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.confirm .card .r:last-child{border-bottom:none}
+.confirm .card .r span{color:var(--muted)}
+.confirm .card .r b{font-family:var(--display);font-weight:500}
+/* quick contact */
+.bk-quick{background:var(--ink);color:var(--bone);padding:clamp(60px,9vh,110px) var(--pad);text-align:center}
+.bk-quick h2{font-family:var(--display);font-weight:500;font-size:clamp(26px,3.4vw,46px);letter-spacing:-0.03em;margin-bottom:34px}
+.bk-quick h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.bk-quick-grid{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.qc{display:flex;align-items:center;gap:12px;border:1px solid var(--line-dk-soft);border-radius:40px;padding:14px 26px;font-family:var(--display);font-weight:500;transition:all .35s}
+.qc:hover{background:var(--honey);color:var(--ink);border-color:var(--honey)}
+@media(max-width:980px){.bk{grid-template-columns:1fr}.bk-aside{min-height:auto}}
+@media(max-width:560px){.bk-modes{grid-template-columns:1fr}.frow{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-page="consultation">
+
+<section class="bk">
+  <aside class="bk-aside">
+    <div class="bgimg frame"><img src="assets/img/real/portrait.webp" alt="" onerror="this.remove()"><div class="veil"></div></div>
+    <div class="ac">
+      <span class="idx" data-hero>10 — Book a Consultation</span>
+      <h1 class="clip" data-hero>Your first step to <em>reversal</em>.</h1>
+      <p class="lead clip" data-hero>A focused, one-to-one conversation to understand your health and map your personal path forward.</p>
+    </div>
+    <div class="bk-steps">
+      <div class="st"><span class="n">01</span><div class="t"><b>Choose your format</b><span>Online, in-person or a quick call</span></div></div>
+      <div class="st"><span class="n">02</span><div class="t"><b>Pick a time</b><span>Select a slot that suits you</span></div></div>
+      <div class="st"><span class="n">03</span><div class="t"><b>Share your story</b><span>A few details so we’re prepared</span></div></div>
+      <div class="st"><span class="n">04</span><div class="t"><b>Confirmation</b><span>Instant confirmation &amp; reminders</span></div></div>
+    </div>
+    <div class="trust">
+      <div><b>15k+</b><span>Patients guided</span></div>
+      <div><b>4.9★</b><span>Patient rating</span></div>
+      <div><b>38</b><span>Countries</span></div>
+    </div>
+  </aside>
+
+  <main class="bk-main">
+    <form id="bkform" onsubmit="return false">
+      <p class="label">01 · Choose your consultation</p>
+      <div class="bk-modes">
+        <div class="mode on" data-mode="Online video"><div class="ic">💻</div><b>Online</b><span>Video call</span></div>
+        <div class="mode" data-mode="In-person"><div class="ic">🏥</div><b>In-person</b><span>Ahmedabad clinic</span></div>
+        <div class="mode" data-mode="Phone / WhatsApp"><div class="ic">📞</div><b>Call</b><span>Phone / WhatsApp</span></div>
+      </div>
+
+      <p class="label">02 · Pick a time</p>
+      <div class="field"><label>Preferred date</label><input type="date" id="bkdate"></div>
+      <div class="field"><label>Available slots</label>
+        <div class="slots">
+          <div class="slot">09:00</div><div class="slot on">10:30</div><div class="slot">12:00</div><div class="slot">15:00</div><div class="slot">16:30</div><div class="slot">18:00</div>
+        </div>
+      </div>
+
+      <p class="label" style="margin-top:34px">03 · About you</p>
+      <div class="frow"><div class="field"><label>Full name</label><input type="text" placeholder="Your name"></div><div class="field"><label>Phone</label><input type="tel" placeholder="+91"></div></div>
+      <div class="field"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+      <div class="field"><label>What would you like help with?</label><textarea placeholder="Briefly tell us about your health goals…"></textarea></div>
+
+      <button class="btn btn-solid bk-submit" style="width:100%;justify-content:center" onclick="document.getElementById('bkform').style.display='none';document.getElementById('bkconfirm').classList.add('show');window.scrollTo({top:0,behavior:'smooth'})">Confirm booking <span class="arw">→</span></button>
+    </form>
+
+    <div class="confirm" id="bkconfirm">
+      <div class="ck">✓</div>
+      <h2>You’re <em>booked</em>.</h2>
+      <p>Thank you. A confirmation and calendar invite are on their way to your inbox.</p>
+      <div class="card">
+        <div class="r"><span>Consultation</span><b>Online video</b></div>
+        <div class="r"><span>Time</span><b>10:30, your selected date</b></div>
+        <div class="r"><span>With</span><b>Dr. Bhavesh Chaudhary</b></div>
+        <div class="r"><span>Status</span><b style="color:var(--pine)">Confirmed</b></div>
+      </div>
+    </div>
+  </main>
+</section>
+
+<section class="bk-quick">
+  <h2 class="reveal">Prefer to <em>reach out</em> directly?</h2>
+  <div class="bk-quick-grid reveal d1">
+    <a href="tel:+919000000000" class="qc">📞 +91 90000 00000</a>
+    <a href="#" class="qc">💬 WhatsApp</a>
+    <a href="mailto:care@drbhaveshchaudhary.com" class="qc">✉ care@drbhaveshchaudhary.com</a>
+  </div>
+</section>
+
+<script src="assets/js/main.js"></script>
+<script>
+(function(){var m=document.querySelectorAll('.mode');m.forEach(function(x){x.addEventListener('click',function(){m.forEach(function(y){y.classList.remove('on');});x.classList.add('on');});});
+var s=document.querySelectorAll('.slot');s.forEach(function(x){x.addEventListener('click',function(){s.forEach(function(y){y.classList.remove('on');});x.classList.add('on');});});})();
+</script>
+</body>
+</html>

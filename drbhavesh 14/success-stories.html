@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Patient Success Stories — Dr. Bhavesh Chaudhary</title>
+<meta name="description" content="Transformation stories — challenge, journey, treatment, lifestyle and outcome — told as editorial features.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== SUCCESS STORIES — editorial transformation features ===== */
+.ss-hero{padding:clamp(150px,20vh,250px) var(--pad) clamp(50px,7vh,90px)}
+.ss-hero h1{font-family:var(--serif);font-size:clamp(52px,10vw,168px);font-weight:300;line-height:0.86;letter-spacing:-0.03em;max-width:13ch}
+.ss-hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:40px}
+.ss-hero .lead{max-width:480px}
+/* featured story */
+.feature{display:grid;grid-template-columns:1.05fr 1fr;min-height:88vh;border-top:1px solid var(--line)}
+.feature .media{position:relative;overflow:hidden;min-height:440px}
+.feature .media .ph{position:absolute;inset:0}
+.feature .media .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:88px;height:88px;border:1px solid rgba(255,255,255,.7);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;z-index:3;font-size:13px;letter-spacing:.18em;text-transform:uppercase;transition:background .4s,color .4s}
+.feature .media .play:hover{background:#fff;color:var(--graphite)}
+.feature .media .play::after{content:'▶';font-size:18px;letter-spacing:0}
+.feature .body{padding:clamp(50px,6vw,100px);display:flex;flex-direction:column;justify-content:center;background:var(--ivory)}
+.feature .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--copper);margin-bottom:26px}
+.feature .body h2{font-family:var(--serif);font-size:clamp(32px,3.6vw,56px);line-height:1.06;margin-bottom:26px}
+.feature .body .q{font-family:var(--serif);font-size:clamp(20px,2vw,26px);font-style:italic;color:var(--medium);line-height:1.5;margin-bottom:34px}
+.arc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:6px}
+.arc div{background:var(--ivory);padding:22px 18px}
+.arc .l{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--light);margin-bottom:8px}
+.arc .v{font-family:var(--serif);font-size:clamp(20px,2.4vw,30px)}
+/* story stack */
+.stories{padding:clamp(80px,12vh,150px) var(--pad)}
+.stories-head{margin-bottom:60px}
+.stories-head h2{font-family:var(--serif);font-size:clamp(36px,5vw,72px);line-height:0.96;margin-top:18px}
+.story-item{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:50px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
+.story-item:last-child{border-bottom:1px solid var(--line)}
+.story-item .no{font-family:var(--serif);font-size:clamp(24px,3vw,40px);color:var(--stone)}
+.story-item .pic{height:260px}
+.story-item .txt .who{display:flex;gap:14px;align-items:baseline;margin-bottom:16px;flex-wrap:wrap}
+.story-item .txt .who b{font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);font-weight:400}
+.story-item .txt .who span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.story-item .txt p{font-size:15px;line-height:1.85;color:var(--medium);max-width:560px;margin-bottom:22px}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{font-size:11px;letter-spacing:.08em;padding:7px 14px;border:1px solid var(--line);border-radius:30px;color:var(--medium)}
+.chip.win{background:var(--graphite);color:var(--ivory);border-color:var(--graphite)}
+/* outcomes band */
+.outc{background:var(--graphite);color:var(--ivory);display:grid;grid-template-columns:repeat(4,1fr)}
+.outc .o{padding:clamp(48px,6vw,90px) clamp(24px,3vw,44px);border-right:1px solid var(--line-light)}
+.outc .o:last-child{border-right:none}
+.outc .ov{font-family:var(--serif);font-size:clamp(44px,5vw,82px);color:var(--ivory);line-height:1;margin-bottom:14px}
+.outc .ol{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.45);line-height:1.7}
+@media(max-width:860px){.feature{grid-template-columns:1fr}.feature .media{min-height:64vw}.story-item{grid-template-columns:1fr;gap:18px}.story-item .no{display:none}.outc{grid-template-columns:1fr 1fr}.outc .o:nth-child(2){border-right:none}}
+.ph{position:relative}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+</style>
+</head>
+<body data-page="success-stories">
+
+<header class="ss-hero">
+  <p class="eyebrow reveal" data-hero style="margin-bottom:30px">04 — Transformations</p>
+  <h1><span class="clip" data-hero>Real people.</span> <em class="clip" data-hero>Real reversals.</em></h1>
+  <div class="row">
+    <p class="lead reveal d1">These are not testimonials. They are journeys — documented with honesty, dignity and the science that made them possible.</p>
+    <p class="section-label reveal d2">Names changed · Stories shared with consent</p>
+  </div>
+</header>
+
+<section class="feature">
+  <div class="media lift" data-hover><div class="ph duo" data-parallax="0.05" data-label="Patient portrait · film"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1400&q=80" alt="Patient portrait" loading="lazy" onerror="this.onerror=null;this.src='assets/img/real/consultation.webp'"></div><a href="#" class="play" aria-label="Play story"></a></div>
+  <div class="body">
+    <p class="tag reveal">Featured Journey</p>
+    <h2 class="reveal d1">From 14 units of insulin to none in eleven months.</h2>
+    <p class="q reveal d2">“I had accepted that I would inject myself for the rest of my life. Dr. Bhavesh refused to accept it for me.”</p>
+    <div class="arc reveal d3">
+      <div><div class="l">Before</div><div class="v">HbA1c 9.8</div></div>
+      <div><div class="l">After</div><div class="v">HbA1c 5.4</div></div>
+      <div><div class="l">Insulin</div><div class="v">Zero</div></div>
+    </div>
+    <div class="reveal d4" style="margin-top:34px"><a href="#stories" class="btn btn-ghost">Read the full story</a></div>
+  </div>
+</section>
+
+<section class="stories" id="stories">
+  <div class="stories-head">
+    <p class="section-label reveal">More Journeys</p>
+    <h2 class="reveal d1">Each one began<br>with a decision.</h2>
+  </div>
+
+  <article class="story-item reveal">
+    <div class="no">01</div>
+    <div class="pic ph lift" data-hover data-label="Lifestyle · morning light"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1000&q=80" alt="Healthy lifestyle" loading="lazy" onerror="this.onerror=null;this.src='assets/img/real/salad-bowl.webp'"></div>
+    <div class="txt">
+      <div class="who"><b>Ramesh, 52</b><span>Type 2 · 8 years</span></div>
+      <p><b>The challenge:</b> Three medications, rising weight and constant fatigue. <b>The journey:</b> A 6-month reset built around his family's food, daily walks and better sleep. <b>The outcome:</b> Off two medications, 14 kg lighter, energy restored.</p>
+      <div class="chips"><span class="chip">Nutrition reset</span><span class="chip">Strength training</span><span class="chip win">2 meds stopped</span></div>
+    </div>
+  </article>
+
+  <article class="story-item reveal">
+    <div class="no">02</div>
+    <div class="pic ph copper lift" data-hover data-label="Patient · portrait"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1000&q=80" alt="Patient portrait" loading="lazy" onerror="this.onerror=null;this.src='assets/img/real/cgm-monitor.webp'"></div>
+    <div class="txt">
+      <div class="who"><b>Anjali, 39</b><span>Prediabetes · PCOS</span></div>
+      <p><b>The challenge:</b> Prediabetes, hormonal imbalance and exhaustion as a working mother. <b>The journey:</b> A sustainable plan that fit a busy life. <b>The outcome:</b> Normal glucose, regular cycles and a confidence she hadn't felt in years.</p>
+      <div class="chips"><span class="chip">Metabolic reset</span><span class="chip">Stress &amp; sleep</span><span class="chip win">Reversed prediabetes</span></div>
+    </div>
+  </article>
+
+  <article class="story-item reveal">
+    <div class="no">03</div>
+    <div class="pic ph duo lift" data-hover data-label="Couple · lifestyle"><img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=1000&q=80" alt="Couple living well" loading="lazy" onerror="this.onerror=null;this.src='assets/img/real/meal-plan.webp'"></div>
+    <div class="txt">
+      <div class="who"><b>Suresh &amp; Meena</b><span>Reversed together</span></div>
+      <p><b>The challenge:</b> A couple both managing type 2, enabling each other's habits. <b>The journey:</b> They changed their home, not just their plates. <b>The outcome:</b> Both off medication, walking 8 km a day, a shared second act of health.</p>
+      <div class="chips"><span class="chip">Household change</span><span class="chip">Community support</span><span class="chip win">Both medication-free</span></div>
+    </div>
+  </article>
+</section>
+
+<section class="outc">
+  <div class="o reveal"><div class="ov"><span data-count="3500" data-suffix="+">3,500+</span></div><div class="ol">Reversals<br>documented</div></div>
+  <div class="o reveal d1"><div class="ov"><span data-count="2.6" data-dec="1" data-suffix="">2.6</span></div><div class="ol">Avg. HbA1c<br>drop</div></div>
+  <div class="o reveal d2"><div class="ov"><span data-count="64" data-suffix="%">64%</span></div><div class="ol">Reduced or<br>stopped meds</div></div>
+  <div class="o reveal d3"><div class="ov"><span data-count="96" data-suffix="%">96%</span></div><div class="ol">Would<br>recommend</div></div>
+</section>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

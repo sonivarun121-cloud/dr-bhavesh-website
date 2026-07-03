@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Dr. Bhavesh Chaudhary — Diabetes Reversal, Reimagined</title>
+<meta name="description" content="Dr. Bhavesh Chaudhary — diabetes reversal specialist, educator, speaker and researcher. A modern movement to reverse type 2 diabetes through science, lifestyle and human care.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<style>
+/* ===== HOME v3 ===== */
+/* ---- hero ---- */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.08fr 0.92fr;gap:clamp(28px,4vw,64px);align-items:center;padding:clamp(120px,15vh,168px) var(--pad) clamp(40px,6vh,72px);overflow:hidden}
+.hero::before{content:'';position:absolute;top:-10%;right:-8%;width:60vw;height:60vw;max-width:780px;max-height:780px;background:radial-gradient(circle,rgba(62,142,107,.16),transparent 62%);z-index:0}
+.hero .ghost{position:absolute;left:var(--pad);bottom:-2.5vw;z-index:0;font-family:var(--display);font-weight:600;font-size:18vw;letter-spacing:-0.05em;color:var(--forest);opacity:.04;white-space:nowrap;pointer-events:none;user-select:none}
+.hx-copy{position:relative;z-index:3;max-width:680px}
+.hx-copy .eyebrow{display:inline-flex;align-items:center;gap:12px}
+.hx-copy .eyebrow::before{content:'';width:34px;height:1px;background:var(--honey)}
+.hx-copy h1{font-family:var(--display);font-weight:500;font-size:clamp(46px,7vw,118px);letter-spacing:-0.05em;line-height:0.9;margin:22px 0 0}
+.hx-copy h1 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.hx-copy .role{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 22px}
+.hx-copy .role span{font-family:var(--display);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--forest);border:1px solid var(--line);border-radius:30px;padding:8px 16px}
+.hx-copy .lead{max-width:520px;margin-bottom:34px}
+.hx-copy .acts{display:flex;gap:14px;flex-wrap:wrap}
+.hx-meta{display:flex;gap:clamp(24px,3vw,48px);flex-wrap:wrap;margin-top:clamp(38px,5vh,60px);padding-top:28px;border-top:1px solid var(--line)}
+.hx-meta .m b{font-family:var(--display);font-weight:600;font-size:clamp(24px,2.6vw,38px);letter-spacing:-0.03em;display:block;line-height:1;color:var(--forest)}
+.hx-meta .m b em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.hx-meta .m span{font-family:var(--display);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px;display:block}
+/* hero visual */
+.hx-visual{position:relative;z-index:2;justify-self:center;width:100%;max-width:520px;aspect-ratio:4/5}
+.hx-visual .panel{position:absolute;inset:auto 0 0 auto;width:88%;height:94%;background:var(--forest);border-radius:var(--r-lg);transform:translate(6%,0)}
+.hx-visual .panel::after{content:'';position:absolute;left:18px;top:18px;right:18px;bottom:18px;border:1px solid var(--line-dk-soft);border-radius:calc(var(--r-lg) - 8px)}
+.hx-visual .portrait{position:absolute;inset:0 auto 6% 0;width:84%;height:96%;border-radius:var(--r-lg);overflow:hidden;box-shadow:0 40px 90px -40px rgba(12,23,18,.6)}
+.hx-visual .portrait img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hx-visual .hbar{position:absolute;left:-10px;top:14%;width:6px;height:42%;background:var(--honey);border-radius:6px;z-index:4}
+.hx-visual .badge{position:absolute;z-index:5;background:rgba(243,241,234,.82);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.5);border-radius:var(--r);padding:16px 20px;box-shadow:0 24px 50px -24px rgba(12,23,18,.5)}
+.hx-visual .badge.b1{right:-4%;top:10%}
+.hx-visual .badge.b1 b{font-family:var(--display);font-weight:600;font-size:30px;color:var(--forest);letter-spacing:-0.03em;display:block;line-height:1}
+.hx-visual .badge.b1 span{font-family:var(--display);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:6px;display:block}
+.hx-visual .badge.b2{left:-6%;bottom:8%;display:flex;align-items:center;gap:12px}
+.hx-visual .badge.b2 .dot{width:9px;height:9px;border-radius:50%;background:var(--jade);box-shadow:0 0 0 4px rgba(62,142,107,.22)}
+.hx-visual .badge.b2 .t b{font-family:var(--display);font-weight:600;font-size:14px;display:block}
+.hx-visual .badge.b2 .t span{font-size:11px;color:var(--muted)}
+.scrollcue{position:absolute;right:var(--pad);bottom:clamp(36px,5vh,60px);z-index:4;font-family:var(--display);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);writing-mode:vertical-rl;display:flex;align-items:center;gap:14px}
+.scrollcue::after{content:'';width:1px;height:50px;background:linear-gradient(var(--honey),transparent)}
+@media(max-width:1200px){.scrollcue{display:none}}
+/* marquee */
+.marquee{background:var(--forest);color:var(--bone);overflow:hidden;white-space:nowrap;padding:18px 0}
+.marquee .track{display:inline-flex;gap:46px;animation:slide 34s linear infinite}
+.marquee span{font-family:var(--display);font-weight:500;font-size:15px;letter-spacing:.03em;display:inline-flex;gap:46px;align-items:center;color:rgba(243,241,234,.85)}
+.marquee span::after{content:'\2735';color:var(--honey)}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* about / manifesto */
+.intro{padding:clamp(80px,13vh,170px) var(--pad);display:grid;grid-template-columns:0.92fr 1.08fr;gap:clamp(36px,6vw,100px);align-items:center}
+.intro .iimg{position:relative;height:clamp(420px,66vh,680px)}
+.intro .iimg .frame{height:100%}
+.intro .iimg .tag{position:absolute;z-index:6;bottom:24px;left:-22px;background:var(--honey);color:var(--ink);border-radius:var(--r);padding:18px 22px;max-width:230px;box-shadow:0 24px 50px -24px rgba(12,23,18,.5)}
+.intro .iimg .tag b{font-family:var(--display);font-weight:600;font-size:15px;display:block;margin-bottom:4px}
+.intro .iimg .tag span{font-size:12.5px;line-height:1.5}
+.intro .itxt .eyebrow{margin-bottom:24px}
+.intro .itxt h2{font-family:var(--display);font-weight:500;font-size:clamp(28px,3.6vw,52px);letter-spacing:-0.03em;line-height:1.04;margin-bottom:24px}
+.intro .itxt h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.intro .itxt p{font-size:16.5px;line-height:1.85;color:var(--muted);max-width:560px}
+.intro .itxt p+p{margin-top:18px}
+.intro .sign{margin-top:34px;display:flex;align-items:center;gap:18px}
+.intro .sign .nm{font-family:var(--accent);font-style:italic;font-size:26px;color:var(--forest)}
+.intro .sign .rl{font-family:var(--display);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line);padding-left:18px}
+/* ===== EXPLORE / ecosystem glimpse ===== */
+.explore{padding:clamp(70px,11vh,150px) var(--pad)}
+.ex-head{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:56px}
+.ex-head h2{font-family:var(--display);font-weight:500;font-size:clamp(32px,5.2vw,88px);letter-spacing:-0.04em;line-height:0.92}
+.ex-head h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.ex-head .sub{max-width:340px;text-align:right;color:var(--muted);font-size:15px;line-height:1.7}
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,30px)}
+.ex-card{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:var(--bone);transition:transform .6s var(--ease),box-shadow .6s var(--ease),border-color .6s}
+.ex-card:hover{transform:translateY(-8px);box-shadow:0 40px 70px -44px rgba(12,23,18,.45);border-color:transparent}
+.ex-card .ex-img{position:relative;height:230px}
+.ex-card .ex-img .num{position:absolute;z-index:5;top:16px;left:18px;font-family:var(--accent);font-style:italic;font-size:22px;color:var(--bone)}
+.ex-card .ex-c{padding:26px 26px 30px;display:flex;flex-direction:column;flex:1}
+.ex-card .ex-c h3{font-family:var(--display);font-weight:500;font-size:clamp(20px,2vw,26px);letter-spacing:-0.02em;margin-bottom:10px}
+.ex-card .ex-c p{font-size:14px;color:var(--muted);line-height:1.65;margin-bottom:22px}
+.ex-card .ex-c .go{margin-top:auto;display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.ex-card .ex-c .go .arw{transition:transform .45s var(--ease)}
+.ex-card:hover .ex-c .go{color:var(--honey-2)}
+.ex-card:hover .ex-c .go .arw{transform:translateX(6px)}
+/* feature card variant (spans wider, dark) */
+.ex-card.feat{grid-column:span 2;flex-direction:row;background:var(--forest);border-color:transparent;color:var(--bone)}
+.ex-card.feat .ex-img{height:auto;width:46%;min-height:300px}
+.ex-card.feat .ex-c{justify-content:center;padding:clamp(30px,3vw,48px)}
+.ex-card.feat .ex-c h3{font-size:clamp(24px,2.6vw,36px)}
+.ex-card.feat .ex-c h3 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.ex-card.feat .ex-c p{color:rgba(243,241,234,.72);font-size:15px;max-width:380px}
+.ex-card.feat .ex-c .go{color:var(--honey)}
+.ex-card.feat .ex-img .num{color:var(--honey)}
+/* stats band */
+.stats{background:var(--ink);color:var(--bone);padding:clamp(70px,11vh,140px) var(--pad);text-align:center}
+.stats .eyebrow{color:var(--honey);margin-bottom:50px;display:block}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.stats-grid .s{border-left:1px solid var(--line-dk-soft);padding-left:24px;text-align:left}
+.stats-grid .s:first-child{border-left:none;padding-left:0}
+.stats-grid .s b{font-family:var(--display);font-weight:600;font-size:clamp(40px,6vw,92px);letter-spacing:-0.04em;line-height:0.9;display:block}
+.stats-grid .s b em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.stats-grid .s span{font-family:var(--display);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:rgba(243,241,234,.55);margin-top:16px;display:block}
+/* quote */
+.quote{padding:clamp(80px,14vh,180px) var(--pad);text-align:center}
+.quote blockquote{font-family:var(--accent);font-weight:300;font-style:italic;font-size:clamp(28px,4.5vw,64px);line-height:1.2;letter-spacing:-0.02em;max-width:20ch;margin:0 auto;color:var(--ink)}
+.quote blockquote b{font-style:normal;font-family:var(--display);font-weight:500;color:var(--pine)}
+.quote cite{display:block;margin-top:40px;font-family:var(--display);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-style:normal}
+@media(max-width:1024px){.hero{grid-template-columns:1fr;gap:50px}.hx-visual{max-width:420px;order:-1}.intro{grid-template-columns:1fr;gap:40px}.ex-grid{grid-template-columns:repeat(2,1fr)}.ex-card.feat{grid-column:span 2}.stats-grid{grid-template-columns:1fr 1fr;gap:44px 24px}.stats-grid .s:nth-child(3){border-left:none;padding-left:0}.ex-head{grid-template-columns:1fr}.ex-head .sub{text-align:left}}
+@media(max-width:620px){.ex-grid{grid-template-columns:1fr}.ex-card.feat{flex-direction:column}.ex-card.feat .ex-img{width:100%;min-height:220px;height:220px}.stats-grid{grid-template-columns:1fr 1fr}.intro .iimg .tag{left:0}}
+/* ---- home: academy strip ---- */
+.h-acad{background:var(--bone-2);padding:clamp(70px,11vh,150px) var(--pad)}
+.h-acad .ah{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:36px}
+.h-acad h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.6vw,68px);letter-spacing:-0.035em;line-height:0.96}
+.h-acad h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.h-acad .astats{display:flex;gap:clamp(24px,3vw,46px);flex-wrap:wrap;margin-bottom:44px;padding-bottom:8px}
+.h-acad .astats div b{font-family:var(--display);font-weight:600;font-size:clamp(24px,2.4vw,36px);color:var(--forest);display:block;line-height:1;letter-spacing:-0.02em}
+.h-acad .astats div b em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.h-acad .astats div span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:7px;display:block}
+.acourses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.acourse{background:var(--bone);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;min-height:200px;transition:transform .5s var(--ease),box-shadow .5s,border-color .5s}
+.acourse:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(12,23,18,.4);border-color:transparent}
+.acourse .lvl{font-family:var(--display);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--jade)}
+.acourse h3{font-family:var(--display);font-weight:500;font-size:21px;letter-spacing:-0.01em;margin:14px 0 auto;padding-bottom:18px}
+.acourse .meta{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
+.acourse .meta .rt{color:var(--honey-2);font-weight:600;font-family:var(--display)}
+/* ---- home: knowledge strip ---- */
+.h-know{padding:clamp(70px,11vh,150px) var(--pad)}
+.h-know .kh{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:46px}
+.h-know h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.6vw,68px);letter-spacing:-0.035em;line-height:0.96}
+.h-know h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--pine)}
+.karts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,34px)}
+.kart{display:block}
+.kart .kimg{height:240px;border-radius:var(--r);margin-bottom:18px}
+.kart .cat{font-family:var(--display);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--jade)}
+.kart h3{font-family:var(--accent);font-style:italic;font-weight:400;font-size:clamp(20px,2vw,28px);line-height:1.2;margin:10px 0 10px;letter-spacing:-0.01em}
+.kart .rt{font-family:var(--display);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.kart:hover h3{color:var(--pine)}
+/* ---- home: media strip ---- */
+.h-media{background:var(--ink);color:var(--bone);padding:clamp(70px,11vh,150px) var(--pad)}
+.h-media .mh{margin-bottom:46px;max-width:680px}
+.h-media h2{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.6vw,68px);letter-spacing:-0.035em;line-height:0.96}
+.h-media h2 em{font-family:var(--accent);font-style:italic;font-weight:300;color:var(--honey)}
+.h-media .mtop{display:grid;grid-template-columns:1.2fr 0.8fr;gap:clamp(24px,3vw,40px);margin-bottom:44px}
+.h-media .feat{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:380px;display:flex;align-items:flex-end;padding:clamp(28px,3vw,44px)}
+.h-media .feat .frame{position:absolute;inset:0;border-radius:var(--r-lg)}
+.h-media .feat .frame .veil{background:linear-gradient(to top,rgba(12,23,18,.92),rgba(12,23,18,.2) 78%)}
+.h-media .feat .c{position:relative;z-index:4}
+.h-media .feat .play{width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(243,241,234,.6);display:flex;align-items:center;justify-content:center;margin-bottom:22px;transition:all .4s}
+.h-media .feat:hover .play{background:var(--honey);color:var(--ink);border-color:var(--honey)}
+.h-media .feat .tag{font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--honey)}
+.h-media .feat h3{font-family:var(--accent);font-style:italic;font-weight:300;font-size:clamp(22px,2.6vw,40px);line-height:1.14;margin-top:14px;max-width:18ch}
+.h-media .mstats{display:flex;flex-direction:column;justify-content:center;gap:22px}
+.h-media .mstats .ms{border-top:1px solid var(--line-dk-soft);padding-top:20px}
+.h-media .mstats .ms b{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.4vw,54px);color:var(--honey);display:block;line-height:1;letter-spacing:-0.03em}
+.h-media .mstats .ms span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(243,241,234,.6);margin-top:8px;display:block}
+.h-media .press{border-top:1px solid var(--line-dk-soft);padding-top:34px;display:flex;align-items:center;gap:clamp(18px,4vw,54px);flex-wrap:wrap;justify-content:center}
+.h-media .press .lab{font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,241,234,.4)}
+.h-media .press span:not(.lab){font-family:var(--accent);font-style:italic;font-size:clamp(17px,2vw,26px);color:rgba(243,241,234,.55);transition:color .4s}
+.h-media .press span:not(.lab):hover{color:var(--honey)}
+@media(max-width:1024px){.acourses,.karts{grid-template-columns:1fr 1fr}.h-media .mtop{grid-template-columns:1fr}}
+@media(max-width:620px){.acourses,.karts{grid-template-columns:1fr}.h-acad .ah,.h-know .kh{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-page="home">
+
+<section class="hero">
+  <span class="ghost" aria-hidden="true">Reversal</span>
+  <div class="hx-copy">
+    <span class="eyebrow" data-hero>Diabetes Reversal · Education · Research</span>
+    <h1 class="clip" data-hero>Dr. Bhavesh<br><em>Chaudhary</em></h1>
+    <div class="role clip" data-hero>
+      <span>Reversal Specialist</span><span>Educator</span><span>Speaker</span><span>Researcher</span>
+    </div>
+    <p class="lead clip" data-hero>Proving that type 2 diabetes is not a life sentence — but a turning point. A modern movement built on science, lifestyle and deeply human care.</p>
+    <div class="acts clip" data-hero>
+      <a href="consultation.html" class="btn btn-honey">Book a consultation <span class="arw">→</span></a>
+      <a href="about.html" class="btn btn-line">Meet Dr. Bhavesh</a>
+    </div>
+    <div class="hx-meta clip" data-hero>
+      <div class="m"><b><span data-count="22" data-suffix="+">22+</span></b><span>Years of practice</span></div>
+      <div class="m"><b><span data-count="15000" data-suffix="+">15,000+</span></b><span>Patients guided</span></div>
+      <div class="m"><b><span data-count="3500" data-suffix="+">3,500+</span></b><span>Diabetes reversals</span></div>
+    </div>
+  </div>
+  <div class="hx-visual" data-hero>
+    <div class="panel"></div>
+    <span class="hbar"></span>
+    <div class="portrait frame"><img src="assets/img/dr-bhavesh.jpg" alt="Dr. Bhavesh Chaudhary"></div>
+    <div class="badge b1"><b><span data-count="38">38</span></b><span>Countries reached</span></div>
+    <div class="badge b2"><span class="dot"></span><div class="t"><b>Now consulting</b><span>Online &amp; in-person</span></div></div>
+  </div>
+  <div class="scrollcue">Scroll to explore</div>
+</section>
+
+<div class="marquee"><div class="track"><span>Reverse, don’t just manage<span>Food as medicine<span>Backed by research<span>180+ keynotes<span>38 countries<span>Reverse, don’t just manage<span>Food as medicine<span>Backed by research<span>180+ keynotes<span>38 countries</span></div></div>
+
+<section class="intro">
+  <div class="iimg">
+    <div class="frame r-lg hoverable" data-parallax="0.05"><img src="assets/img/dr-bhavesh.jpg" alt="Dr. Bhavesh Chaudhary in clinic" loading="lazy"></div>
+    <div class="tag"><b>Board-certified</b><span>Endocrinology &amp; metabolic medicine</span></div>
+  </div>
+  <div class="itxt">
+    <span class="eyebrow reveal">A doctor on a mission</span>
+    <h2 class="reveal d1">For two decades, I’ve watched people told to simply <em>live with</em> diabetes. I built a different path.</h2>
+    <p class="reveal d2">My work brings together clinical science, nutrition, movement and behaviour change into one structured, supported journey — the same method that has helped thousands of people step off rising medication and reclaim their health.</p>
+    <p class="reveal d2">It’s not a diet or a quick fix. It’s a complete ecosystem of care, education and research — designed to make reversal possible, repeatable and human.</p>
+    <div class="sign reveal d3"><span class="nm">Dr. Bhavesh Chaudhary</span><span class="rl">Founder &amp; Lead Physician</span></div>
+  </div>
+</section>
+
+<section class="explore">
+  <div class="ex-head">
+    <h2 class="reveal">The complete<br><em>ecosystem</em>.</h2>
+    <p class="sub reveal d1">Ten connected worlds — from reversal and research to learning, stories and speaking. Step into any one.</p>
+  </div>
+  <div class="ex-grid">
+
+    <a class="ex-card feat reveal" href="diabetes-reversal.html">
+      <div class="ex-img frame" data-parallax="0.04"><img src="assets/img/real/glucometer.jpg" alt="Diabetes Reversal" loading="lazy" onerror="this.remove()"><div class="veil"></div><span class="num">03</span></div>
+      <div class="ex-c"><h3>Diabetes <em>Reversal</em></h3><p>The science and the method behind reversing type 2 diabetes — explained simply, proven clinically.</p><span class="go">Explore the method <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal d1" href="about.html">
+      <div class="ex-img frame" data-tone="jade"><img src="assets/img/dr-bhavesh.jpg" alt="About" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">02</span></div>
+      <div class="ex-c"><h3>About</h3><p>The story, philosophy and credentials behind the movement.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal" href="success-stories.html">
+      <div class="ex-img frame" data-tone="honey"><img src="assets/img/real/consultation.webp" alt="Success Stories" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">04</span></div>
+      <div class="ex-c"><h3>Success Stories</h3><p>Real patients, real numbers, real transformations.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal d1" href="academy.html">
+      <div class="ex-img frame"><img src="assets/img/real/teaching.webp" alt="Academy" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">05</span></div>
+      <div class="ex-c"><h3>The Academy</h3><p>A luxury learning platform for patients and clinicians alike.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal d2" href="course.html">
+      <div class="ex-img frame" data-tone="jade"><img src="assets/img/real/meal-plan.webp" alt="The Reversal Method" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">06</span></div>
+      <div class="ex-c"><h3>The Reversal Method™</h3><p>The flagship 16-week programme to reverse diabetes.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal" href="knowledge-library.html">
+      <div class="ex-img frame" data-tone="sand"><img src="assets/img/real/cgm-monitor.webp" alt="Knowledge Library" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">07</span></div>
+      <div class="ex-c"><h3>Knowledge Library</h3><p>A premium magazine of nutrition, lifestyle and science.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal d1" href="media.html">
+      <div class="ex-img frame" data-tone="ink"><img src="assets/img/real/speaking.webp" alt="Media and Speaking" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">08</span></div>
+      <div class="ex-c"><h3>Media &amp; Speaking</h3><p>Keynotes, interviews, podcasts and press features.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal d2" href="research.html">
+      <div class="ex-img frame" data-tone="jade"><img src="assets/img/real/salad-bowl.webp" alt="Research" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">09</span></div>
+      <div class="ex-c"><h3>Research &amp; Publications</h3><p>Peer-reviewed papers, clinical work and downloads.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card feat reveal" href="consultation.html">
+      <div class="ex-img frame" data-parallax="0.04"><img src="assets/img/real/teaching.webp" alt="Book a Consultation" loading="lazy" onerror="this.remove()"><div class="veil"></div><span class="num">10</span></div>
+      <div class="ex-c"><h3>Book a <em>Consultation</em></h3><p>Begin your reversal journey — online, in-person or by call. A focused, one-to-one conversation to map your path forward.</p><span class="go">Book your slot <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card reveal d1" href="contact.html">
+      <div class="ex-img frame" data-tone="sand"><img src="assets/img/real/cgm-monitor.webp" alt="Contact" loading="lazy" onerror="this.remove()"><div class="veil soft"></div><span class="num">11</span></div>
+      <div class="ex-c"><h3>Contact</h3><p>Clinic location, hours, social channels and FAQ.</p><span class="go">Explore <span class="arw">→</span></span></div>
+    </a>
+
+    <a class="ex-card feat reveal d2" href="hospital/index.html">
+      <div class="ex-img frame" data-tone="jade"><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=80" alt="Aatmiya Care Hospital" loading="lazy" onerror="this.onerror=null;this.src='assets/img/real/consultation.webp'"><div class="veil"></div><span class="num">12</span></div>
+      <div class="ex-c"><h3>Aatmiya Care <em>Hospital</em></h3><p>The multispecialty hospital in Bharuch where the reversal philosophy becomes everyday clinical care — 24×7 emergency, expert specialists and a dedicated diabetes reversal centre.</p><span class="go">Visit the hospital <span class="arw">→</span></span></div>
+    </a>
+
+  </div>
+</section>
+
+<section class="h-acad">
+  <div class="ah">
+    <div><span class="eyebrow reveal">From the Academy</span><h2 class="reveal d1" style="margin-top:16px">Learn the <em>method</em>.</h2></div>
+    <a href="academy.html" class="btn btn-line reveal d1">Browse all courses <span class="arw">→</span></a>
+  </div>
+  <div class="astats reveal">
+    <div><b><span data-count="24">24</span></b><span>Courses</span></div>
+    <div><b><span data-count="12000" data-suffix="+">12,000+</span></b><span>Students</span></div>
+    <div><b><span data-count="38">38</span></b><span>Countries</span></div>
+    <div><b>4.9 <em>★</em></b><span>Avg rating</span></div>
+  </div>
+  <div class="acourses">
+    <a class="acourse reveal" href="course.html"><span class="lvl">Flagship · 16 weeks</span><h3>The Reversal Method™</h3><div class="meta"><span>48 lessons</span><span class="rt">4.9 ★</span></div></a>
+    <a class="acourse reveal d1" href="academy.html"><span class="lvl">For clinicians</span><h3>Reversal for Clinicians</h3><div class="meta"><span>Certificate</span><span class="rt">4.8 ★</span></div></a>
+    <a class="acourse reveal d2" href="academy.html"><span class="lvl">Nutrition</span><h3>Eating for Metabolism</h3><div class="meta"><span>Self-paced</span><span class="rt">4.9 ★</span></div></a>
+  </div>
+</section>
+
+<section class="h-know">
+  <div class="kh">
+    <div><span class="eyebrow reveal">From the Knowledge Library</span><h2 class="reveal d1" style="margin-top:16px">Read &amp; <em>learn</em>.</h2></div>
+    <a href="knowledge-library.html" class="btn btn-line reveal d1">Visit the library <span class="arw">→</span></a>
+  </div>
+  <div class="karts">
+    <a class="kart reveal" href="knowledge-library.html"><div class="kimg frame hoverable"><img src="assets/img/real/meal-plan.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Nutrition</span><h3>The plate that quietly reverses diabetes</h3><div class="rt">9 min read</div></a>
+    <a class="kart reveal d1" href="knowledge-library.html"><div class="kimg frame hoverable" data-tone="jade"><img src="assets/img/real/portrait.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Lifestyle</span><h3>The 9-minute walk that changes everything</h3><div class="rt">4 min read</div></a>
+    <a class="kart reveal d2" href="knowledge-library.html"><div class="kimg frame hoverable" data-tone="ink"><img src="assets/img/real/fitness-flatlay.webp" alt="" loading="lazy" onerror="this.remove()"></div><span class="cat">Research</span><h3>What the latest remission studies reveal</h3><div class="rt">11 min read</div></a>
+  </div>
+</section>
+
+<section class="h-media">
+  <div class="mh">
+    <span class="eyebrow reveal" style="color:var(--honey)">Media &amp; Speaking</span>
+    <h2 class="reveal d1" style="margin-top:16px">From the <em>stage</em>.</h2>
+  </div>
+  <div class="mtop">
+    <a class="feat reveal" href="media.html">
+      <div class="frame" data-parallax="0.04"><img src="assets/img/real/speaking.webp" alt="Featured keynote" loading="lazy" onerror="this.remove()"><div class="veil"></div></div>
+      <div class="c"><div class="play">▶</div><p class="tag">Featured Keynote · TEDx</p><h3>“Diabetes is not a life sentence — it’s a turning point.”</h3></div>
+    </a>
+    <div class="mstats">
+      <div class="ms reveal"><b><span data-count="180" data-suffix="+">180+</span></b><span>Keynotes delivered</span></div>
+      <div class="ms reveal d1"><b><span data-count="38">38</span></b><span>Countries reached</span></div>
+      <div class="ms reveal d2"><b>5M+</b><span>Views online</span></div>
+    </div>
+  </div>
+  <div class="press reveal">
+    <span class="lab">As featured in</span>
+    <span>The Times</span><span>Forbes Health</span><span>CNBC</span><span>Mint</span><span>The Hindu</span><span>YourStory</span>
+  </div>
+</section>
+
+<section class="stats">
+  <span class="eyebrow reveal">The impact, in numbers</span>
+  <div class="stats-grid">
+    <div class="s reveal"><b><span data-count="3500" data-suffix="+">3,500+</span></b><span>Diabetes reversals</span></div>
+    <div class="s reveal d1"><b><span data-count="180" data-suffix="+">180+</span></b><span>Keynotes delivered</span></div>
+    <div class="s reveal d2"><b><span data-count="40" data-suffix="+">40+</span></b><span>Publications</span></div>
+    <div class="s reveal d3"><b><span data-count="96" data-suffix="%">96%</span></b><span>Would recommend</span></div>
+  </div>
+</section>
+
+<section class="quote">
+  <blockquote class="reveal">“Diabetes is not a life sentence. It’s a <b>turning point</b> — and the turn is yours to make.”</blockquote>
+  <cite class="reveal d1">Dr. Bhavesh Chaudhary</cite>
+</section>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/cms.js"></script>
+</body>
+</html>

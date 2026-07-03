@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Premium medical consultation suite">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F1EA"/>
+      <stop offset="0.52" stop-color="#EBE7DC"/>
+      <stop offset="1" stop-color="#DBD4C4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="22%" r="55%">
+      <stop offset="0" stop-color="#D39A4E" stop-opacity="0.33"/>
+      <stop offset="1" stop-color="#D39A4E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#124A38"/>
+      <stop offset="1" stop-color="#0C1712"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3E8E6B"/>
+      <stop offset="1" stop-color="#0E3B2E"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="30" stdDeviation="28" flood-color="#0C1712" flood-opacity="0.22"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <circle cx="140" cy="120" r="260" fill="#3E8E6B" opacity="0.08"/>
+  <circle cx="1460" cy="880" r="340" fill="#0E3B2E" opacity="0.10"/>
+  
+  <rect x="178" y="152" width="1244" height="696" rx="42" fill="url(#dark)" filter="url(#softShadow)"/>
+  <rect x="222" y="196" width="1156" height="608" rx="32" fill="none" stroke="#F3F1EA" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="292" y="286" width="420" height="312" rx="28" fill="#F3F1EA" opacity="0.92"/>
+  <rect x="348" y="345" width="260" height="20" rx="10" fill="#0E3B2E" opacity="0.20"/>
+  <rect x="348" y="400" width="310" height="14" rx="7" fill="#0E3B2E" opacity="0.14"/>
+  <rect x="348" y="437" width="230" height="14" rx="7" fill="#0E3B2E" opacity="0.14"/>
+  <circle cx="1025" cy="460" r="142" fill="#D39A4E" opacity="0.95"/>
+  <path d="M930 460h190M1025 365v190" stroke="#0C1712" stroke-width="18" stroke-linecap="round" opacity="0.62"/>
+  <path d="M815 650c120-88 244-88 372 0" fill="none" stroke="#AAC8B5" stroke-width="28" stroke-linecap="round" opacity="0.5"/>
+  <rect x="760" y="230" width="420" height="62" rx="31" fill="#F3F1EA" opacity="0.12"/>
+  <rect x="760" y="720" width="250" height="18" rx="9" fill="#F3F1EA" opacity="0.23"/>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.38"/>
+</svg>

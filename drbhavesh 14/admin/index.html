@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Dr. Bhavesh Chaudhary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="login" class="login">
+  <form id="loginForm" class="login-card" autocomplete="on">
+    <span class="brand">VERDA · Admin</span>
+    <h1>Welcome back</h1>
+    <p class="sub">Sign in to manage the website content.</p>
+    <label>Username<input type="text" id="u" name="username" autocomplete="username" required></label>
+    <label>Password<input type="password" id="p" name="password" autocomplete="current-password" required></label>
+    <div id="loginErr" class="err" hidden></div>
+    <button type="submit" class="btn primary">Sign in</button>
+    <p class="hint">Default login is <b>admin</b> / <b>admin123</b> — change it after signing in.</p>
+  </form>
+</section>
+
+<!-- DASHBOARD -->
+<section id="app" class="app" hidden>
+  <aside class="side">
+    <div class="side-top">
+      <span class="brand">VERDA · Admin</span>
+      <nav class="tabs">
+        <button class="tab active" data-tab="hero">Hero &amp; intro</button>
+        <button class="tab" data-tab="stats">Stats / metrics</button>
+        <button class="tab" data-tab="courses">Courses &amp; prices</button>
+        <button class="tab" data-tab="payments">Payments</button>
+        <button class="tab" data-tab="enrollments">Enrollments</button>
+        <button class="tab" data-tab="students">Students &amp; access</button>
+        <button class="tab" data-tab="account">Account</button>
+      </nav>
+    </div>
+    <div class="side-bot">
+      <a class="view-site" href="/" target="_blank">View website ↗</a>
+      <button id="logout" class="btn ghost sm">Sign out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div id="toast" class="toast" hidden></div>
+
+    <!-- HERO -->
+    <div class="panel" data-panel="hero">
+      <header class="phead"><div><h2>Hero &amp; intro</h2><p>The headline area at the top of the home page.</p></div><button class="btn primary" id="saveHero">Save changes</button></header>
+      <div class="grid2">
+        <label>Eyebrow (small line above the name)<input type="text" id="h_eyebrow"></label>
+        <div class="row2">
+          <label>Title line 1<input type="text" id="h_title1"></label>
+          <label>Title line 2 (italic)<input type="text" id="h_title2"></label>
+        </div>
+        <label>Role tags (comma separated)<input type="text" id="h_roles" placeholder="Reversal Specialist, Educator, Speaker"></label>
+        <label>Lead paragraph<textarea id="h_lead" rows="3"></textarea></label>
+        <div class="row2">
+          <label>Primary button text<input type="text" id="h_cta1"></label>
+          <label>Secondary button text<input type="text" id="h_cta2"></label>
+        </div>
+      </div>
+      <h3 class="sub-h">Hero metrics (3)</h3>
+      <div id="h_meta" class="metric-rows"></div>
+    </div>
+
+    <!-- STATS -->
+    <div class="panel" data-panel="stats" hidden>
+      <header class="phead"><div><h2>Stats / metrics</h2><p>“The impact, in numbers” section on the home page.</p></div><button class="btn primary" id="saveStats">Save changes</button></header>
+      <div id="statRows" class="metric-rows"></div>
+      <button class="btn ghost" id="addStat">+ Add metric</button>
+    </div>
+
+    <!-- COURSES -->
+    <div class="panel" data-panel="courses" hidden>
+      <header class="phead"><div><h2>Courses &amp; prices</h2><p>The Academy course cards. Prices sync to checkout automatically.</p></div><button class="btn primary" id="addCourse">+ Add course</button></header>
+      <div id="courseList" class="course-list"></div>
+    </div>
+
+    <!-- PAYMENTS -->
+    <div class="panel" data-panel="payments" hidden>
+      <header class="phead"><div><h2>Payments</h2><p>Connect Razorpay so students can pay for courses.</p></div><button class="btn primary" id="savePay">Save</button></header>
+      <div id="pay_status" class="status"></div>
+      <div class="grid2 narrow">
+        <label>Razorpay Key ID<input type="text" id="pay_key" placeholder="rzp_live_xxxxxxxxxxxx" autocomplete="off"></label>
+        <label>Razorpay Key Secret<input type="password" id="pay_secret" placeholder="enter your key secret" autocomplete="off"></label>
+        <label>Business name (shown at checkout)<input type="text" id="pay_biz"></label>
+        <label class="toggle"><input type="checkbox" id="pay_enabled"> <span>Accept live payments</span></label>
+        <label class="toggle"><input type="checkbox" id="pay_demo"> <span>Demo mode (no real charge)</span></label>
+      </div>
+      <p class="help">Get your keys at <b>dashboard.razorpay.com → Settings → API Keys</b>. The secret is stored only on your server and never shown on the website. Set each course's redirect link under <b>Courses &amp; prices</b>.</p>
+      <p class="help"><b>Demo mode</b> lets you showcase the full journey — enroll → instant access code → into the Academy — without real payment or Razorpay keys. It only runs while live payments are off. Turn it off before going live.</p>
+    </div>
+
+    <!-- ENROLLMENTS -->
+    <div class="panel" data-panel="enrollments" hidden>
+      <header class="phead"><div><h2>Enrollments</h2><p>Everyone who has purchased a course, newest first.</p></div><button class="btn ghost sm" id="reloadEnroll">Refresh</button></header>
+      <div id="enrollWrap"></div>
+    </div>
+
+    <!-- STUDENTS -->
+    <div class="panel" data-panel="students" hidden>
+      <header class="phead"><div><h2>Students &amp; access</h2><p>Everyone with access to the learning platform, plus their sign-in code. You can grant access manually too.</p></div><button class="btn ghost sm" id="reloadStudents">Refresh</button></header>
+      <div class="grant-box">
+        <h3 class="sub-h">Grant access manually</h3>
+        <div class="grant-row">
+          <label>Name<input type="text" id="g_name" placeholder="Student name"></label>
+          <label>Email<input type="email" id="g_email" placeholder="student@email.com"></label>
+          <label>Course<select id="g_course"></select></label>
+          <button class="btn primary" id="grantBtn">Grant access</button>
+        </div>
+        <div id="grantErr" class="err" hidden></div>
+      </div>
+      <div id="studentWrap"></div>
+    </div>
+
+    <!-- ACCOUNT -->
+    <div class="panel" data-panel="account" hidden>
+      <header class="phead"><div><h2>Account</h2><p>Change your admin password.</p></div></header>
+      <div class="grid2 narrow">
+        <label>Current password<input type="password" id="pw_cur"></label>
+        <label>New password<input type="password" id="pw_new"></label>
+        <label>Confirm new password<input type="password" id="pw_conf"></label>
+        <button class="btn primary" id="savePw">Update password</button>
+      </div>
+      <hr class="sep">
+      <header class="phead"><div><h3>Reset content</h3><p>Restore all content back to the original built-in values.</p></div><button class="btn danger ghost" id="resetContent">Reset to defaults</button></header>
+    </div>
+  </main>
+</section>
+
+<!-- Course editor modal -->
+<div id="courseModal" class="modal" hidden>
+  <div class="modal-card">
+    <button class="modal-x" id="courseClose" aria-label="Close">✕</button>
+    <h2 id="courseModalTitle">Add course</h2>
+    <div class="grid2">
+      <label>Title<input type="text" id="c_title"></label>
+      <div class="row2">
+        <label>Audience badge<input type="text" id="c_audience" placeholder="Patients"></label>
+        <label>Card tone<select id="c_tone"><option value="">Forest (default)</option><option value="copper">Copper</option><option value="duo">Duo</option></select></label>
+      </div>
+      <label>Meta line<input type="text" id="c_meta" placeholder="Nutrition · 4 weeks"></label>
+      <label>Description<textarea id="c_desc" rows="3"></textarea></label>
+      <div class="row2">
+        <label>Price (₹, number only)<input type="number" id="c_price" min="0" step="1"></label>
+        <label>Checkout ID<input type="text" id="c_id" placeholder="auto from title"></label>
+      </div>
+      <label>Course access link (where buyers go after paying)<input type="url" id="c_redirect" placeholder="https://yourplatform.com/course-login"></label>
+    </div>
+    <div id="courseErr" class="err" hidden></div>
+    <div class="modal-acts">
+      <button class="btn ghost danger" id="courseDelete" hidden>Delete</button>
+      <button class="btn ghost" id="courseCurriculum" hidden>Edit curriculum →</button>
+      <span class="spacer"></span>
+      <button class="btn ghost" id="courseCancel">Cancel</button>
+      <button class="btn primary" id="courseSave">Save course</button>
+    </div>
+  </div>
+</div>
+
+<!-- Curriculum editor modal -->
+<div id="currModal" class="modal" hidden>
+  <div class="modal-card wide">
+    <button class="modal-x" id="currClose" aria-label="Close">✕</button>
+    <h2>Curriculum <span id="currCourseName" class="dim"></span></h2>
+    <p class="help">Build the modules and lessons students see inside the platform. Text lessons support simple formatting: <b>## heading</b>, <b>- bullet</b>, and <b>**bold**</b>.</p>
+    <div id="currModules" class="curr-modules"></div>
+    <button class="btn ghost" id="addModule">+ Add module</button>
+    <div id="currErr" class="err" hidden></div>
+    <div class="modal-acts">
+      <span class="spacer"></span>
+      <button class="btn ghost" id="currCancel">Cancel</button>
+      <button class="btn primary" id="currSave">Save curriculum</button>
+    </div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
